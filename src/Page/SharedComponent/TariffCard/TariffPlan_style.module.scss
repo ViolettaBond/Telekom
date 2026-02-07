@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.tariffContainer {
+    width: 100vw;
+    height: auto;
+    background-color: #d0dfe9;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 4rem;
+
+    .planSection {
+        width: 70vw;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+
+        .leftPlan {
+            width: 25vw;
+            height: 45vh;
+            padding: 20px;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            border: 1px solid rgba(255, 194, 130, 0.5);
+            box-shadow: inset 1px 1px 10px 0px rgba(255, 255, 255, 0.5);
+
+            h2 {
+                width: 20vw;
+                height: auto;
+                font-size: 4rem;
+                font-weight: 700;
+                color: #000000;
+            }
+
+            p {
+                font-size: 1.6rem;
+                height: 15vh;
+                color: #555;
+                line-height: 1.6;
+            }
+
+            .subTitle {
+                font-weight: 500;
+                color: #34495e;
+            }
+
+            .addSubTitle {
+                font-size: 1.5rem;
+                color: #666;
+            }
+
+            .noteText {
+                font-size: 1.4rem;
+            }
+
+            button {
+                width: 8vw;
+                height: 4vh;
+                cursor: pointer;
+                background: none;
+                border-radius: 6px;
+                border: 1px ridge #121c42;
+                font-size: 1.5rem;
+            }
+        }
+
+        .tariffTable {
+            width: 40vw;
+            padding: 15px;
+            gap: 15px;
+            box-sizing: border-box;
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            background-color: #ffffff;
+
+            .tariffHead,
+            .tariffRow {
+                display: grid;
+                grid-template-columns: 1.2fr 1fr 1.4fr 1.2fr;
+                align-items: center;
+            }
+
+            .tariffHead {
+                font-weight: 600;
+                font-size: 1.5rem;
+                border-radius: 0.5rem 0.5rem 0 0;
+            }
+
+            .tariffRow {
+                font-size: 1.6rem;
+                color: #333;
+                transition: background-color 0.2s;
+            }
+
+            .endTariff {
+                width: 40vw;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                align-items: center;
+
+                .endTitle {
+                    width: 40vw;
+                    font-size: 12px;
+                    color: #121c42;
+                    text-align: left;
+                    max-width: 80%;
+                    line-height: 1.5;
+                }
+
+                .endBut {
+                    display: flex;
+                    height: 10vh;
+                    align-items: end;
+
+                    .end {
+                        font-size: 1.5rem;
+                        color: #666;
+                        font-weight: 500;
+                    }
+
+                    .endButton {
+                        width: 15vw;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .tariffContainer {
+        gap: 3rem;
+
+        .planSection {
+            width: 85vw;
+            flex-direction: column;
+            gap: 3rem;
+
+            .leftPlan {
+                width: 100%;
+                height: auto;
+                min-height: 35vh;
+
+                h2 {
+                    width: 100%;
+                    font-size: 3.2rem;
+                }
+
+                p {
+                    height: auto;
+                    min-height: 12vh;
+                    font-size: 1.5rem;
+                }
+
+                button {
+                    width: 25vw;
+                    height: 5vh;
+                    font-size: 1.4rem;
+                }
+            }
+
+            .tariffTable {
+                width: 100%;
+
+                .tariffHead,
+                .tariffRow {
+                    grid-template-columns: 1.2fr 1fr 1.4fr 1.2fr;
+                }
+
+                .tariffHead {
+                    font-size: 1.4rem;
+                }
+
+                .tariffRow {
+                    font-size: 1.5rem;
+                }
+
+                .endTariff {
+                    width: 100%;
+
+                    .endTitle {
+                        width: 100%;
+                        font-size: 11px;
+                        max-width: 90%;
+                    }
+
+                    .endBut {
+                        .endButton {
+                            width: 30vw;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .tariffContainer {
+        gap: 2rem;
+        padding: 20px 0;
+
+        .planSection {
+            width: 90vw;
+            flex-direction: column;
+            gap: 2rem;
+
+            .leftPlan {
+                width: 100%;
+                height: auto;
+                min-height: 40vh;
+                padding: 15px;
+                gap: 1.5rem;
+
+                h2 {
+                    width: 100%;
+                    font-size: 2.5rem;
+                    text-align: center;
+                }
+
+                p {
+                    height: auto;
+                    min-height: 10vh;
+                    font-size: 1.4rem;
+                    text-align: center;
+                }
+
+                .subTitle,
+                .addSubTitle,
+                .noteText {
+                    text-align: center;
+                }
+
+                button {
+                    width: 40vw;
+                    height: 4.5vh;
+                    font-size: 1.3rem;
+                    margin: 0 auto;
+                }
+            }
+
+            .tariffTable {
+                width: 100%;
+                padding: 10px;
+                gap: 10px;
+                overflow-x: auto;
+
+                .tariffHead,
+                .tariffRow {
+                    grid-template-columns: 1.2fr 1fr 1.4fr 1.2fr;
+                    min-width: 600px;
+                }
+
+                .tariffHead {
+                    font-size: 1.3rem;
+                }
+
+                .tariffRow {
+                    font-size: 1.4rem;
+                }
+
+                .endTariff {
+                    width: 100%;
+                    min-width: 600px;
+
+                    .endTitle {
+                        width: 100%;
+                        font-size: 10px;
+                        max-width: 95%;
+                        text-align: center;
+                    }
+
+                    .endBut {
+                        flex-direction: column;
+                        height: auto;
+                        min-height: 12vh;
+                        gap: 10px;
+                        align-items: center;
+
+                        .end {
+                            font-size: 1.3rem;
+                            text-align: center;
+                        }
+
+                        .endButton {
+                            width: 50vw;
+                            height: 4.5vh;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

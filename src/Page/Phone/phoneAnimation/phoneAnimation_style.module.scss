@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.animationOfficeColor {
+    width: 100%;
+    max-width: 100vw;
+    background-color: #d0dfe9;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    .animationOffice {
+        width: 70vw;
+        max-width: 1200px;
+        height: 60vh;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        h1 {
+            z-index: 1;
+            text-align: center;
+            font-size: 56px;
+            width: 100%;
+            max-width: 46vw;
+            color: #121c42;
+        }
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .animationOffice {
+        width: 85vw;
+        height: 50vh;
+
+        h1 {
+            font-size: 42px;
+            max-width: 60vw;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .animationOffice {
+        width: 90vw;
+        height: 40vh;
+
+        h1 {
+            font-size: 32px;
+            max-width: 80vw;
+        }
+    }
+}

@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+html {
+    font-size: 62.5%;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.faqPage {
+    width: 100vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    .headFAQ {
+        width: 100vw;
+        height: 40vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #e8eaee;
+        background-image: url(../../assets/backgroundFAQ.png);
+        background-repeat: no-repeat;
+        background-size: contain;
+        h1 {
+            height: 30vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            font-size: 6rem;
+            color: #000000;
+        }
+    }
+    .faqContainerMain {
+        width: 70vw;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        margin: 0 auto;
+        gap: 40px;
+        .faqContainer {
+            width: 70vw;
+            height: 90vh;
+            display: flex;
+            margin: 0 auto;
+            gap: 40px;
+            .sidebar {
+                width: 25%;
+                ul {
+                    height: 30vh;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-between;
+
+                    li {
+                        border-radius: 8px;
+                        cursor: pointer;
+                        transition: all 0.3s;
+                        font-size: 1.8rem;
+                        list-style-type: none;
+                        &:hover {
+                            color: #eb7a15;
+                        }
+                    }
+                    a {
+                        color: black;
+                        &:hover {
+                            color: #eb7a15;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.phoneMain {
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    .phone {
+        width: auto;
+        .phoneSwitch {
+            h2 {
+                width: 40vw;
+                height: 20vh;
+                margin: 0 auto;
+                font-size: 1.6rem;
+                font-weight: 400;
+                line-height: 1.4;
+                color: #121c42;
+            }
+
+            .switcher {
+                width: 100vw;
+                height: 40vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                .leftButton,
+                .rightButton {
+                    width: 15vw;
+                    height: 20vh;
+                    padding: 15px;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-between;
+                    cursor: pointer;
+                    border: none;
+                    text-align: left;
+                }
+
+                .leftButton {
+                    border-radius: 20px 0px 0px 20px;
+                }
+
+                .rightButton {
+                    border-radius: 0px 20px 20px 0px;
+                }
+
+                p:nth-child(1) {
+                    font-size: 2rem;
+                    font-weight: 600;
+                    color: #121c42;
+                }
+
+                p:nth-child(2) {
+                    width: 8vw;
+                    font-size: 1.4rem;
+                }
+            }
+
+            .switcher button.active {
+                p {
+                    color: white;
+                }
+                border-color: #ff7a00 !important;
+                color: #ff7a00 !important;
+                background-color: #eb7a15 !important;
+            }
+        }
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .phoneMain {
+        .phone {
+            .phoneSwitch {
+                h2 {
+                    width: 60vw;
+                    height: 15vh;
+                    font-size: 1.8rem;
+                    line-height: 1.5;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    text-align: center;
+                }
+
+                .switcher {
+                    height: 35vh;
+
+                    .leftButton,
+                    .rightButton {
+                        width: 20vw;
+                        height: 18vh;
+                        padding: 12px;
+                    }
+
+                    p:nth-child(1) {
+                        font-size: 1.8rem;
+                    }
+
+                    p:nth-child(2) {
+                        width: 12vw;
+                        font-size: 1.2rem;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .phoneMain {
+        .phone {
+            .phoneSwitch {
+                h2 {
+                    width: 80vw;
+                    height: 30vh;
+                    font-size: 1.6rem;
+                    line-height: 1.4;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    text-align: center;
+                }
+
+                .switcher {
+                    height: 30vh;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    .leftButton,
+                    .rightButton {
+                        width: 70vw;
+                        height: 12vh;
+                        padding: 10px;
+                        flex-direction: row;
+                        justify-content: space-between;
+                        align-items: center;
+                        text-align: center;
+                    }
+
+                    .leftButton {
+                        border-radius: 20px;
+                    }
+
+                    .rightButton {
+                        border-radius: 20px;
+                    }
+
+                    p:nth-child(1) {
+                        font-size: 1.6rem;
+                        width: auto;
+                    }
+
+                    p:nth-child(2) {
+                        width: auto;
+                        font-size: 1.2rem;
+                        text-align: right;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,345 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 62.5%;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+@media (min-width: 1025px) {
+    .sliderContent {
+        width: 70vw;
+        height: 70vh;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+    }
+    .navigationSection {
+        display: flex;
+        width: 100vw;
+        height: 10vh;
+        align-items: center;
+        margin: 0 auto;
+        padding-top: 14vh;
+        .navigationWrapper {
+            width: 70vw;
+        }
+    }
+
+    .sliderContent {
+        width: 70vw;
+        height: 85vh;
+        padding-top: 21px;
+        display: flex;
+        flex-direction: row;
+
+        .leftPanel {
+            width: 35vw;
+            height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            .textContent {
+                width: 35vw;
+                height: 55vh;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-evenly;
+                .slideTitle {
+                    display: block;
+                    width: 100%;
+                    font-size: 60px;
+                    font-weight: 500;
+                }
+                .orange {
+                    color: #eb7a15;
+                }
+                .width30 {
+                    max-width: 30vw;
+                }
+
+                .width28 {
+                    max-width: 26vw;
+                }
+                .descriptionBox {
+                    width: 30vw;
+                    height: 25vh;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-around;
+                    font-size: 16px;
+                }
+                .buttonBox {
+                    button {
+                        width: 10vw;
+                        height: 6vh;
+                        border: none;
+                        border-radius: 12px;
+                        background-color: #eb7a15;
+                        color: #f5f5f5;
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+
+        .rightPanel {
+            width: 40vw;
+            height: 81vh;
+            .imageWrapper {
+                width: 40vw;
+                height: 30vh;
+                .mainImage {
+                    width: 40vw;
+                    height: auto;
+                }
+            }
+        }
+
+        .arrowsContainer {
+            height: 15vh;
+            width: 25vw;
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+
+            .navArrow {
+                cursor: pointer;
+                img {
+                    width: 2vw;
+                    height: auto;
+                }
+            }
+            .dots {
+                height: 3vh;
+                p {
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .navigationSection {
+        width: 70vw;
+        height: auto;
+        padding-top: 7vh;
+        display: flex;
+        justify-content: center;
+        .navigationWrapper {
+            width: 90vw;
+            .navigation_p {
+                width: 100%;
+                display: flex;
+                justify-content: flex-start;
+                gap: 3vw;
+            }
+        }
+    }
+
+    .navigation_pp {
+        font-size: 1.6rem;
+        white-space: nowrap;
+    }
+
+    .sliderContent {
+        width: 85vw;
+        min-height: 30vh;
+        margin: 0 auto;
+        display: flex;
+        gap: 4vw;
+    }
+
+    .leftPanel {
+        width: 50%;
+        min-height: 30vh;
+        display: flex;
+        flex-direction: column;
+
+        .textContent {
+            width: 100%;
+            min-height: 27vh;
+            display: flex;
+            flex-direction: column;
+            gap: 2vh;
+
+            .slideTitle {
+                font-size: 4rem;
+                line-height: 1.15;
+            }
+
+            .width30,
+            .width28 {
+                max-width: 100%;
+            }
+
+            .descriptionBox {
+                width: 100%;
+                height: auto;
+                font-size: 1.7rem;
+                gap: 1.5vh;
+            }
+
+            .buttonBox {
+                button {
+                    width: 18vw;
+                    height: 4vh;
+                    border: none;
+                    border-radius: 12px;
+                    background-color: #eb7a15;
+                    color: #f5f5f5;
+                    font-size: 18px;
+                }
+            }
+        }
+        .arrowsContainer {
+            width: 40vw;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+    }
+
+    .rightPanel {
+        width: 50%;
+        min-height: 30vh;
+
+        .imageWrapper {
+            width: 100%;
+            height: auto;
+
+            .mainImage {
+                width: 100%;
+                height: auto;
+            }
+        }
+    }
+
+    .arrowsContainer {
+        width: 45%;
+        height: auto;
+
+        .navArrow img {
+            width: 3vw;
+        }
+
+        .dots p {
+            font-size: 1.5rem;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .navigationSection {
+        width: 100%;
+        padding-top: 10vh;
+        display: flex;
+        justify-content: center;
+    }
+
+    .navigationWrapper {
+        width: 90vw;
+    }
+
+    .navigation_p {
+        width: 100%;
+        gap: 4vw;
+        overflow-x: auto;
+        align-items: end;
+    }
+
+    .navigation_pp {
+        font-size: 1.4rem;
+        white-space: nowrap;
+    }
+
+    .sliderContent {
+        width: 90vw;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 2vh;
+        min-height: 75vh;
+    }
+
+    .leftPanel,
+    .rightPanel {
+        width: 100%;
+        min-height: 30vh;
+    }
+
+    .rightPanel {
+        display: flex;
+        justify-content: center;
+
+        .imageWrapper {
+            width: 100%;
+            min-height: 30vh;
+
+            .mainImage {
+                width: 100%;
+                height: auto;
+            }
+        }
+    }
+
+    .leftPanel {
+        min-height: 45vh;
+
+        .textContent {
+            width: 100%;
+            min-height: 35vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
+            .slideTitle {
+                font-size: 2.8rem;
+                line-height: 1.2;
+            }
+
+            .descriptionBox {
+                min-height: 18vh;
+                font-size: 1.5rem;
+                line-height: 1.4;
+            }
+
+            .buttonBox {
+                height: 10vh;
+
+                button {
+                    width: 60%;
+                    height: 5vh;
+                    border: none;
+                    border-radius: 12px;
+                    background-color: #eb7a15;
+                    color: #f5f5f5;
+                    font-size: 1.5rem;
+                }
+            }
+        }
+
+        .arrowsContainer {
+            width: 100%;
+            min-height: 6vh;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    }
+
+    .arrowsContainer {
+        .navArrow img {
+            width: 6vw;
+        }
+
+        .dots p {
+            font-size: 1.4rem;
+        }
+    }
+}

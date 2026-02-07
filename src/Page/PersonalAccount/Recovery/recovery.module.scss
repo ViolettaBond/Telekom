@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 62.5%;
+    font-family: 'Roboto', sans-serif;
+}
+
+.registerMain {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: #c7d9e7;
+    background-image: url(../../../assets/backgroundRegister.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    .register {
+        height: 80vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-evenly;
+        img {
+            width: 85%;
+        }
+        .loginAcc {
+            width: 100vw;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            .login {
+                width: 35%;
+                height: 55vh;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                background-color: #e8eaee;
+                border-radius: 8px;
+                ul {
+                    width: 15vw;
+                    display: flex;
+                    justify-content: center;
+                    li {
+                        width: 3vw;
+                        height: 5vh;
+                        list-style-type: none;
+                        font-size: 1.6rem;
+                        color: #858ba1;
+                        cursor: pointer;
+                    }
+                    li:hover {
+                        color: #eb7a15;
+                    }
+                    .active {
+                        color: #eb7a15;
+                    }
+                }
+
+                .title {
+                    width: 80%;
+                    height: 6vh;
+                    display: flex;
+                    justify-content: center;
+                    h2 {
+                        width: 80%;
+                        display: flex;
+                        font-size: 2.8rem;
+                        font-weight: 400;
+                        color: #121c42;
+                    }
+                }
+
+                .password {
+                    width: 33vw;
+                    height: 20vh;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: space-around;
+                    input {
+                        width: 27vw;
+                        height: 5vh;
+                        border-radius: 8px;
+                        border: 1px solid;
+                        padding: 8px;
+                    }
+                    input::placeholder {
+                        width: 100%;
+                        color: #858ba1;
+                    }
+                    input:focus::placeholder {
+                        color: transparent;
+                    }
+                }
+
+                .endLogin {
+                    width: 29vw;
+                    height: 10vh;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    margin: 0 auto;
+                    button:nth-child(1) {
+                        height: 5vh;
+                        width: 6vw;
+                        border-radius: 8px;
+                        border: 1px solid black;
+                        font-size: 1.6rem;
+                        cursor: pointer;
+                    }
+
+                    .butTwo {
+                        width: 6vw;
+                        height: 5vh;
+                        border: none;
+                        border-radius: 8px;
+                        background-color: #eb7a15;
+                        color: #e8eaee;
+                        font-size: 1.6rem;
+                        cursor: pointer;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (min-width: 739px) and (max-width: 1024px) {
+    .registerMain {
+        .register {
+            height: 48vh;
+            img {
+                width: 20vw;
+            }
+            .loginAcc {
+                height: 55vh;
+                .login {
+                    width: 55%;
+                    height: 30vh;
+                    align-items: center;
+                    ul {
+                        height: 8vh;
+                        align-items: end;
+                        li {
+                            height: 2vh;
+                        }
+                        li:hover {
+                            color: #eb7a15;
+                        }
+                        .active {
+                            color: #eb7a15;
+                        }
+                    }
+
+                    .title {
+                        width: 90%;
+                        height: 6vh;
+                        display: flex;
+                        justify-content: center;
+                        h2 {
+                            width: 80%;
+                            font-weight: 500;
+                        }
+                    }
+
+                    .password {
+                        input {
+                            width: 40vw;
+                            height: 3vh;
+                        }
+                        input::placeholder {
+                            font-size: 1.8rem;
+                        }
+                    }
+
+                    .endLogin {
+                        height: 15vh;
+                        flex-direction: column;
+                        justify-content: space-evenly;
+                        button:nth-child(1) {
+                            width: 16vw;
+                            height: 3vh;
+                            border-radius: 8px;
+                            border: 1px solid black;
+                            font-size: 1.8rem;
+                            cursor: pointer;
+                        }
+
+                        .butTwo {
+                            width: 16vw;
+                            height: 3vh;
+                            font-size: 1.8rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 738px) {
+    .registerMain {
+        .register {
+            height: 50vh;
+            img {
+                width: 40vw;
+            }
+            .loginAcc {
+                height: 55vh;
+                .login {
+                    width: 80%;
+                    height: 35vh;
+                    align-items: center;
+                    ul {
+                        width: 20vw;
+                        height: 8vh;
+                        align-items: end;
+                        li {
+                            width: 20vw;
+                            height: 2vh;
+                        }
+                        .active {
+                            color: #eb7a15;
+                        }
+                    }
+
+                    .title {
+                        width: 90%;
+                        height: 4vh;
+                        display: flex;
+                        justify-content: center;
+                        h2 {
+                            width: 80%;
+                            font-size: 2rem;
+                            font-weight: 500;
+                        }
+                    }
+
+                    .password {
+                        width: 60vw;
+                        input {
+                            width: 60vw;
+                            height: 3vh;
+                        }
+                        input::placeholder {
+                            font-size: 1.2rem;
+                        }
+                    }
+
+                    .endLogin {
+                        height: 15vh;
+                        flex-direction: column;
+                        justify-content: space-evenly;
+                        button:nth-child(1) {
+                            width: 24vw;
+                            height: 3vh;
+                            border-radius: 8px;
+                            border: 1px solid black;
+                            font-size: 1.6rem;
+                        }
+
+                        .butTwo {
+                            width: 24vw;
+                            height: 3vh;
+                            font-size: 1.6rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

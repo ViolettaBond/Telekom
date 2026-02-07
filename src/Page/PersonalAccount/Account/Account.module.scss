@@ -1,0 +1,476 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 62.5%;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.accountMain {
+    width: 100vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    .accountContainer {
+        width: 100vw;
+        height: 50vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-evenly;
+        background-color: #d0dfe9;
+        h1 {
+            display: flex;
+            align-items: end;
+            height: 25vh;
+            font-size: 6rem;
+            color: #121c42;
+        }
+        .accountStatus {
+            width: 70vw;
+            height: 20vh;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            .statusText {
+                font-size: 1.6rem;
+                font-weight: 500;
+                color: #121c42;
+                span {
+                    color: #eb7a15;
+                }
+            }
+            .accountActions {
+                width: 16vw;
+                display: flex;
+                justify-content: space-between;
+                .actionItem {
+                    width: 9vw;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    p {
+                        font-size: 1.4rem;
+                    }
+                }
+                .actionItemTwo {
+                    width: 5vw;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    p {
+                        font-size: 1.4rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .clientInfo {
+        width: 70vw;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5rem;
+        .reminder {
+            height: 10vh;
+            display: flex;
+            align-items: end;
+            h3 {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+                font-size: 1.4rem;
+                font-weight: 400;
+                color: #121c42;
+                span {
+                    font-weight: 700;
+                    color: #eb7a15;
+                }
+            }
+        }
+
+        .infoBlock {
+            display: grid;
+            grid-template-columns: 26rem 1fr;
+
+            .title {
+                width: 15vw;
+                font-size: 2.3rem;
+                font-weight: 700;
+                color: #121c42;
+            }
+
+            .list {
+                display: flex;
+                flex-direction: column;
+                gap: 0.8rem;
+
+                .row {
+                    display: flex;
+                    gap: 0.6rem;
+                    font-size: 1.4rem;
+
+                    .label {
+                        height: 4vh;
+                        font-weight: 400;
+                        color: #121c42;
+                    }
+
+                    .value {
+                        font-weight: 500;
+                    }
+
+                    .link {
+                        height: 2vh;
+                        border-bottom: 1px solid #eb7a15;
+                        color: #eb7a15;
+                        font-weight: 400;
+                        cursor: pointer;
+                    }
+                }
+            }
+            .leftCol {
+                display: flex;
+                flex-direction: column;
+                gap: 1.5rem;
+                align-items: flex-start;
+            }
+
+            .payBtn {
+                width: 8vw;
+                height: 5vh;
+                background: #eb7a15;
+                color: #fff;
+                border: none;
+                border-radius: 4px;
+                font-size: 1.4rem;
+                cursor: pointer;
+                transition: 0.2s;
+
+                &:hover {
+                    background: #d96f12;
+                }
+            }
+        }
+    }
+
+    .cardsMain {
+        width: 70vw;
+        height: 120vh;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        gap: 4rem;
+        h2 {
+            font-size: 3.2rem;
+            font-weight: 600;
+            color: #000;
+        }
+    }
+
+    .cards {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3rem;
+
+        .card {
+            height: 26rem;
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            gap: 1.6rem;
+            background: #f4f7fa;
+            border-radius: 1.2rem;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+            padding: 2rem;
+            h3 {
+                font-size: 2.2rem;
+                font-weight: 400;
+                color: #000;
+            }
+
+            .text {
+                width: 20vw;
+                font-size: 1.4rem;
+                line-height: 1.6;
+                color: #1f2a44;
+            }
+
+            button {
+                min-width: 200px;
+                max-width: 10vw;
+                height: 3.2rem;
+                background: #eb7a15;
+                color: #fff;
+                border: none;
+                border-radius: 0.4rem;
+                cursor: pointer;
+            }
+        }
+    }
+    .serviceCallMain {
+        width: 100vw;
+        height: 60vh;
+        display: flex;
+        justify-content: end;
+        background-image: url(../../../assets/peopleBackground.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: relative;
+        z-index: 0;
+        .serviceCall {
+            width: 50vw;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            h2 {
+                font-size: 3.2rem;
+                width: 12vw;
+                height: 17vh;
+                color: #121c42;
+            }
+            p {
+                width: 20vw;
+                height: 14vh;
+                font-size: 1.8rem;
+                color: #121c42;
+            }
+            button {
+                width: 6vw;
+                height: 4vh;
+                border-radius: 4px;
+                border: none;
+                cursor: pointer;
+                background-color: #eb7a15;
+                color: #f5f5f5;
+            }
+        }
+    }
+}
+
+@media (min-width: 739px) and (max-width: 1024px) {
+    .accountMain {
+        .accountContainer {
+            height: 40vh;
+            .accountStatus {
+                align-items: center;
+                .accountActions {
+                    width: 25vw;
+                    .actionItem {
+                        width: 15vw;
+                    }
+                    .actionItemTwo {
+                        width: 8vw;
+                    }
+                    .actionItem p,
+                    .actionItemTwo p {
+                        font-size: 1.4rem;
+                    }
+                }
+            }
+        }
+
+        .clientInfo {
+            .reminder {
+                height: 6vh;
+                h3 {
+                    font-size: 2.2rem;
+                }
+            }
+
+            .infoBlock {
+                .title {
+                    font-size: 2.6rem;
+                }
+
+                .list {
+                    .row {
+                        font-size: 1.8rem;
+
+                        .value {
+                            font-weight: 600;
+                        }
+
+                        .link {
+                            font-weight: 400;
+                        }
+                    }
+                }
+            }
+        }
+
+        .cardsMain {
+            height: 72vh;
+            h2 {
+                font-size: 3.6rem;
+            }
+        }
+
+        .cards {
+            .card {
+                height: auto;
+                h3 {
+                    font-size: 2.6rem;
+                    font-weight: 500;
+                }
+
+                .text {
+                    font-size: 1.8rem;
+                }
+
+                button {
+                    width: 12vw;
+                    font-size: 16px;
+                }
+            }
+        }
+        .serviceCallMain {
+            height: 22vh;
+            .serviceCall {
+                height: 20vh;
+                h2 {
+                    font-size: 3.2rem;
+                    display: flex;
+                    align-items: center;
+                    width: 40vw;
+                    height: 14vh;
+                }
+                p {
+                    width: 25vw;
+                }
+                button {
+                    width: 15vw;
+                    font-size: 1.6rem;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 738px) {
+    .accountMain {
+        .accountContainer {
+            h1 {
+                font-size: 4rem;
+            }
+            .accountStatus {
+                height: 15vh;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+
+                .accountActions {
+                    width: 70vw;
+                    .actionItem {
+                        width: 32vw;
+                    }
+                    .actionItemTwo {
+                        width: 18vw;
+                    }
+                }
+            }
+        }
+
+        .clientInfo {
+            width: 80vw;
+            .reminder {
+                height: 8vh;
+                h3 {
+                    font-size: 1.8rem;
+                    span {
+                        font-weight: 700;
+                        color: #eb7a15;
+                    }
+                }
+            }
+
+            .infoBlock {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                .list {
+                    .row {
+                        font-size: 1.6rem;
+
+                        .value {
+                            font-weight: 600;
+                        }
+
+                        .link {
+                            font-weight: 400;
+                        }
+                    }
+                }
+                .leftCol {
+                    h3 {
+                        width: auto;
+                    }
+                }
+            }
+        }
+
+        .cardsMain {
+            width: 80vw;
+            height: 155vh;
+            h2 {
+                font-size: 3.6rem;
+            }
+            .cards {
+                grid-template-columns: repeat(1, 1fr);
+
+                .card {
+                    height: auto;
+                    padding: 2rem;
+                    h3 {
+                        font-weight: 600;
+                    }
+
+                    .text {
+                        width: 50vw;
+                        font-size: 1.6rem;
+                    }
+                    button {
+                        width: 10vw;
+                    }
+                }
+            }
+        }
+
+        .serviceCallMain {
+            width: 100vw;
+            height: 22vh;
+            background-image: url(../../../assets/peopleBackground.png);
+            background-position: 15%;
+            .serviceCall {
+                width: 40vw;
+                height: 20vh;
+                display: flex;
+                align-items: end;
+                text-align: right;
+                h2 {
+                    width: 40vw;
+                    font-size: 2.2rem;
+                }
+                p {
+                    width: 40vw;
+                }
+                button {
+                    width: 15vw;
+                    height: 4vh;
+                    font-size: 1.6rem;
+                    border-radius: 4px;
+                    border: none;
+                    cursor: pointer;
+                    background-color: #eb7a15;
+                    color: #f5f5f5;
+                }
+            }
+        }
+    }
+}

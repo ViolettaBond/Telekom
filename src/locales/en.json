@@ -1,0 +1,972 @@
+{
+    "header": {
+        "about": "About the Company",
+        "internet": "Internet",
+        "phone": "Telephony",
+        "hosting": "Hosting",
+        "account": "Personal Account"
+    },
+
+    "services": {
+        "title_parts": {
+            "before": "Services for ",
+            "middle": " or ",
+            "after": ""
+        },
+        "home": "home",
+        "office": "office",
+        "items": [
+            {
+                "title": "High-speed",
+                "titleColor": "internet",
+                "button": "Connect",
+                "buttonSecond": "Tariff plans",
+                "description": "As is commonly believed, replicated from foreign sources, modern research may be declared as violating universal ethical and moral standards. Taking into account key behavioral scenarios, constant information and propaganda support of our activities entails the process of implementation and modernization of favorable prospects."
+            },
+            {
+                "title": "Quality",
+                "titleColor": "telephony",
+                "button": "Connect",
+                "buttonSecond": "Tariff plans",
+                "description": "In their desire to improve the quality of life, they forget that the high-tech concept of social structure creates the need to include a number of extraordinary measures in the production plan, taking into account a set of favorable prospects."
+            },
+            {
+                "title": "Diverse",
+                "titleColor": "TV Sharq TV",
+                "button": "Connect",
+                "buttonSecond": "More details",
+                "description": "The high level of involvement of target audience representatives is clear evidence of a simple fact: constant quantitative growth and the scope of our activity are crucial for innovative management methods. Just as socio-economic development speaks about the possibilities of existing financial and administrative conditions."
+            },
+            {
+                "title": "Reliable",
+                "titleColor": "hosting",
+                "button": "Connect",
+                "buttonSecond": "Types of hosting",
+                "description": "Taking into account the current international situation, strengthening and developing the internal structure ensures the participation of a wide range (of specialists) in shaping the appropriate conditions for activation."
+            }
+        ]
+    },
+
+    "slider": {
+        "slides": [
+            {
+                "id": 1,
+                "highlight": "first",
+                "title": "«Apelsin Bonus» Promotion",
+                "titleWidth": 30,
+                "button": "More details",
+                "description": "When paying for services of SP LLC «SHARQ TELEKOM» through the «Apelsin» application, a Bonus of 3% (three percent) of the top-up amount (amount of funds credited) is provided.",
+                "data": "September 14, 2020",
+                "navigationItems": [
+                    {
+                        "id": 1,
+                        "title": "News and promotions",
+                        "icon": "fire"
+                    },
+                    {
+                        "id": 2,
+                        "title": "Technical works"
+                    },
+                    {
+                        "id": 3,
+                        "title": "Useful"
+                    },
+                    {
+                        "id": 4,
+                        "title": "Useful"
+                    },
+                    {
+                        "id": 5,
+                        "title": "Useful"
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "highlight": "last",
+                "title": "Dear subscribers",
+                "titleWidth": 28,
+                "button": "More details",
+                "description": "According to the message from SUE «Cybersecurity Center», the number of outgoing threats (botnets, spam mailings, distribution of computer viruses, etc.) is increasing in the national segment of the internet.",
+                "descriptionBonus": "In this regard, we draw your attention to the need to regularly update equipment software and antivirus",
+                "data": "September 14, 2020",
+                "navigationItems": [
+                    {
+                        "id": 1,
+                        "title": "News and promotions",
+                        "icon": "fire"
+                    },
+                    {
+                        "id": 2,
+                        "title": "Technical works",
+                        "icon": "technwork"
+                    },
+                    {
+                        "id": 3,
+                        "title": "Useful",
+                        "icon": "star"
+                    }
+                ]
+            },
+            {
+                "id": 3,
+                "highlight": "first",
+                "title": "New tariff plan",
+                "titleWidth": 28,
+                "button": "More details",
+                "description": "There is a possibility to connect to the service with equipment provided by Sharq Telekom company. You can find out details from the Sales Group by phone.",
+                "data": "September 12, 2020",
+                "navigationItems": [
+                    {
+                        "id": 1,
+                        "title": "Work schedule",
+                        "icon": "technwork"
+                    },
+                    {
+                        "id": 2,
+                        "title": "Coverage area",
+                        "icon": "star"
+                    },
+                    {
+                        "id": 3,
+                        "title": "Network status",
+                        "icon": "fire"
+                    }
+                ]
+            }
+        ]
+    },
+
+    "tariff": {
+        "title": {
+            "line1": "Popular tariff.",
+            "line2": "Always unlimited internet"
+        },
+        "items": [
+            {
+                "title": "30,000 soums for 5 MB/s",
+                "description": "can be connected by all pensioners without exception.",
+                "descriptionColor": "Tariff Tabarruk 5",
+                "button": "Connect",
+                "hasIcon": false
+            },
+            {
+                "title": "230,000 soums for 40 MB/s",
+                "description": "+ Wi-Fi router for free.",
+                "descriptionColor": "Tariff Wi-Fi plus 40",
+                "button": "Connect",
+                "hasIcon": true
+            },
+            {
+                "title": "350,000 soums for 80 MB/s",
+                "description": "feel high speed at an affordable price.",
+                "descriptionColor": "Tariff Unlim 80",
+                "button": "Connect",
+                "hasIcon": false
+            },
+            {
+                "title": "70,000 soums for 15 MB/s",
+                "description": "can be connected by all students without exception.",
+                "descriptionColor": "Tariff «Study 15»",
+                "button": "Connect",
+                "hasIcon": false
+            },
+            {
+                "title": "350,000 soums for 80 MB/s",
+                "description": "feel high speed at an affordable price.",
+                "descriptionColor": "Tariff Unlim 80",
+                "button": "Connect",
+                "hasIcon": false
+            }
+        ]
+    },
+
+    "vacancy": {
+        "title": "Vacancies",
+        "buttons": {
+            "hh": "Link to hh.uz",
+            "send": "Send Resume"
+        },
+        "form": {
+            "title": "Feedback",
+            "name": "Your Name",
+            "phone": "Phone Number",
+            "email": "Email",
+            "message": "Message",
+            "policy": "By submitting, you agree to the Privacy Policy",
+            "submit": "Submit"
+        },
+        "list": [
+            {
+                "title": "Manager",
+                "content": "Required work experience: 3–6 years",
+                "employment": "Full-time, full day",
+                "responsibilities": "Responsibilities:",
+                "p1": "1. Supervising the work of accounting for liabilities and business operations.",
+                "p2": "2. Maintaining operational accounting of cash receipts and payments.",
+                "p3": "3. Participating in the development of measures to ensure financial discipline.",
+                "p4": "4. Providing reliable accounting information to reporting users.",
+                "p5": "5. Maintaining records of tax calculations.",
+                "p6": "6. Participating in determining accounting methods.",
+                "p7": "7. Preparing data for reporting.",
+                "p8": "8. Ensuring the safety of accounting documents.",
+                "p9": "9. Participating in economic analysis of financial and economic activities.",
+                "p10": "10. Forming and maintaining an accounting database.",
+                "p11": "11. Participating in the automation of accounting processes.",
+                "requirements": "Requirements:",
+                "gender": "1. Gender — not important;",
+                "education": "2. Education: higher (economic);",
+                "experience": "3. Work experience: at least 5 years;",
+                "language": "4. Language skills: Russian, English/Uzbek;",
+                "knowledge": "5. PC knowledge, 1C Accounting 8.3;",
+                "ACCA": "6. International certificates are welcome;",
+                "conditions": "Conditions:",
+                "work": "1. 5-day work week;",
+                "office": "2. Office in the city center;",
+                "official": "3. Official employment;",
+                "company": "4. Foreign company;"
+            },
+            {
+                "title": "IT Specialist",
+                "content": "Required work experience: 1–3 years",
+                "employment": "Full-time, full day",
+                "responsibilities": "Responsibilities:",
+                "p1": "1. Support and administration of servers and workstations.",
+                "p2": "2. Installation, configuration and updating of software.",
+                "p3": "3. Ensuring stable operation of local network and internet connection.",
+                "p4": "4. Diagnosis and elimination of hardware and software malfunctions.",
+                "p5": "5. Ensuring information security and data backup.",
+                "p6": "6. Maintaining technical documentation.",
+                "p7": "7. Consulting employees on the use of IT systems.",
+                "p8": "8. Participation in the implementation of new IT solutions.",
+                "p9": "9. Monitoring equipment and services.",
+                "p10": "10. Interaction with contractors and providers.",
+                "p11": "11. Supporting corporate information systems.",
+                "requirements": "Requirements:",
+                "gender": "1. Gender — not important;",
+                "education": "2. Education: higher / secondary special (IT);",
+                "experience": "3. Work experience: from 1 year;",
+                "language": "4. Russian language, English — welcome;",
+                "knowledge": "5. Knowledge of Windows, network technologies, databases;",
+                "ACCA": "6. IT certificates are welcome;",
+                "conditions": "Conditions:",
+                "work": "1. 5-day work week;",
+                "office": "2. Work in the office;",
+                "official": "3. Official employment;",
+                "company": "4. Stable company;"
+            },
+            {
+                "title": "Engineer",
+                "content": "Required work experience: 2–5 years",
+                "employment": "Full-time, full day",
+                "responsibilities": "Responsibilities:",
+                "p1": "1. Development and analysis of technical documentation.",
+                "p2": "2. Control over the performance of engineering and technical work.",
+                "p3": "3. Conducting technical calculations and tests.",
+                "p4": "4. Participation in design and equipment modernization.",
+                "p5": "5. Control over compliance with technical standards.",
+                "p6": "6. Interaction with contracting organizations.",
+                "p7": "7. Analysis of equipment failure causes.",
+                "p8": "8. Preparation of reports on work performed.",
+                "p9": "9. Participation in the implementation of new technologies.",
+                "p10": "10. Optimization of production processes.",
+                "p11": "11. Compliance with labor protection standards.",
+                "requirements": "Requirements:",
+                "gender": "1. Gender — not important;",
+                "education": "2. Higher technical education;",
+                "experience": "3. Work experience: from 2 years;",
+                "language": "4. Knowledge of Russian language;",
+                "knowledge": "5. Knowledge of specialized software and standards;",
+                "ACCA": "6. Certificates are welcome;",
+                "conditions": "Conditions:",
+                "work": "1. 5-day work week;",
+                "office": "2. Modern office;",
+                "official": "3. Official employment;",
+                "company": "4. Stable company;"
+            },
+            {
+                "title": "Marketer",
+                "content": "Required work experience: 1–3 years",
+                "employment": "Full-time, full day",
+                "responsibilities": "Responsibilities:",
+                "p1": "1. Development and implementation of marketing strategies.",
+                "p2": "2. Market and competitive environment analysis.",
+                "p3": "3. Planning and launching advertising campaigns.",
+                "p4": "4. Managing social networks and digital channels.",
+                "p5": "5. Preparation of marketing materials.",
+                "p6": "6. Control of advertising budget.",
+                "p7": "7. Analysis of marketing activities effectiveness.",
+                "p8": "8. Interaction with contractors.",
+                "p9": "9. Participation in company brand development.",
+                "p10": "10. Preparation of reports.",
+                "p11": "11. Monitoring market trends.",
+                "requirements": "Requirements:",
+                "gender": "1. Gender — not important;",
+                "education": "2. Education: marketing / economics;",
+                "experience": "3. Work experience: from 1 year;",
+                "language": "4. Russian, English — welcome;",
+                "knowledge": "5. Knowledge of digital tools;",
+                "ACCA": "6. Certificates are welcome;",
+                "conditions": "Conditions:",
+                "work": "1. 5-day work week;",
+                "office": "2. Work in the office;",
+                "official": "3. Official employment;",
+                "company": "4. Developing company;"
+            },
+            {
+                "title": "Call Center Employee",
+                "content": "Work experience not required",
+                "employment": "Full-time, shift schedule",
+                "responsibilities": "Responsibilities:",
+                "p1": "1. Receiving incoming and outgoing calls.",
+                "p2": "2. Consulting clients on company services.",
+                "p3": "3. Processing inquiries and applications.",
+                "p4": "4. Maintaining customer database.",
+                "p5": "5. Recording inquiries and complaints.",
+                "p6": "6. Compliance with service standards.",
+                "p7": "7. Working with internal systems.",
+                "p8": "8. Transferring complex inquiries to specialists.",
+                "p9": "9. Quality control of service.",
+                "p10": "10. Preparation of reports.",
+                "p11": "11. Compliance with corporate regulations.",
+                "requirements": "Requirements:",
+                "gender": "1. Gender — not important;",
+                "education": "2. Education: at least secondary;",
+                "experience": "3. Work experience: welcome;",
+                "language": "4. Competent Russian speech;",
+                "knowledge": "5. Confident PC skills;",
+                "ACCA": "6. Training provided;",
+                "conditions": "Conditions:",
+                "work": "1. Shift schedule;",
+                "office": "2. Comfortable office;",
+                "official": "3. Official employment;",
+                "company": "4. Stable company;"
+            }
+        ]
+    },
+    "about": {
+        "title": "About Company",
+        "description1": "Sharq Telekom company began its activities in July 2003. Today it is one of the leading data transmission network operators in Uzbekistan.",
+        "description2": "The company has the necessary technical potential to provide services at a modern level and implement new projects.",
+        "newEra": "New Era",
+        "description3": "With the advent of the era of information and communication technologies, each of us stands on the threshold of entering the world information community, and against this background, it is quite natural for Sharq Telekom company to meet the highest requirements set by our clients.",
+        "advantagesTitle1": "The eastern wind blew, I want to help.",
+        "advantagesTitle2": "Trust the wind, it will lead you to the goal.",
+        "productTitle": "Title",
+        "productDescription": "Text leading to tariffs and services, etc.",
+        "companyPhoto": "Sharq Telekom office",
+        "gridBlock": [
+            {
+                "id": 1,
+                "title": "Eastern Politeness",
+                "description": "And yet, obvious signs of the victory of institutionalization, initiated exclusively synthetically, are associatively distributed across industries."
+            },
+            {
+                "id": 2,
+                "title": "Flexibility",
+                "description": "And yet, obvious signs of the victory of institutionalization, initiated exclusively synthetically, are associatively distributed across industries."
+            },
+            {
+                "id": 3,
+                "title": "Convenience",
+                "description": "And yet, obvious signs of the victory of institutionalization, initiated exclusively synthetically, are associatively distributed across industries."
+            },
+            {
+                "id": 4,
+                "title": "Prices",
+                "description": "And yet, obvious signs of the victory of institutionalization, initiated exclusively synthetically, are associatively distributed across industries."
+            },
+            {
+                "id": 5,
+                "title": "Speed",
+                "description": "And yet, obvious signs of the victory of institutionalization, initiated exclusively synthetically, are associatively distributed across industries."
+            },
+            {
+                "id": 6,
+                "title": "Support",
+                "description": "And yet, obvious signs of the victory of institutionalization, initiated exclusively synthetically, are associatively distributed across industries."
+            }
+        ],
+        "gridProductBlock": [
+            {
+                "id": 1,
+                "title": "Internet for Home",
+                "description": "In general, of course, constant quantitative growth and the scope of our"
+            },
+            {
+                "id": 2,
+                "title": "Internet for Office",
+                "description": "In general, of course, constant quantitative growth and the scope of our"
+            },
+            {
+                "id": 3,
+                "title": "Telephony",
+                "description": "In general, of course, constant quantitative growth and the scope of our"
+            },
+            {
+                "id": 4,
+                "title": "Sharq TV",
+                "description": "In general, of course, constant quantitative growth and the scope of our"
+            },
+            {
+                "id": 5,
+                "title": "Hosting",
+                "description": "In general, of course, constant quantitative growth and the scope of our"
+            },
+            {
+                "id": 6,
+                "title": "VDS",
+                "description": "In general, of course, constant quantitative growth and the scope of our"
+            }
+        ]
+    },
+    "faq": {
+        "title": "Useful Information",
+        "sidebarItems": [
+            {
+                "text": "Internet",
+                "link": "/internet"
+            },
+            {
+                "text": "Telephony",
+                "link": "/phone"
+            },
+            {
+                "text": "Hosting",
+                "link": "/hosting"
+            },
+            {
+                "text": "Useful Information",
+                "link": "/faq"
+            },
+            {
+                "text": "Offers",
+                "link": "/offers"
+            }
+        ]
+    },
+
+    "askedQuestions": {
+        "title": "Frequently Asked Questions",
+        "items": [
+            {
+                "id": 1,
+                "title": "How to connect?",
+                "text": "You can connect by submitting an application on our website, calling the hotline, or contacting the nearest sales office. Our specialist will select a suitable tariff and agree on the connection time."
+            },
+            {
+                "id": 2,
+                "title": "How to switch to a new tariff",
+                "text": "In general, of course, constant quantitative growth and the scope of our activity leave no chance for priority requirements. Similarly, the established organizational structure creates prerequisites for experiments that are striking in their scale and grandeur."
+            },
+            {
+                "id": 3,
+                "title": "Documents for connection",
+                "text": "For individuals, a passport and TIN are required. For legal entities - a package of constituent documents, an extract from the Unified State Register of Legal Entities, and a power of attorney for the representative. A detailed list of documents is available in the 'Connection' section on our website."
+            },
+            {
+                "id": 4,
+                "title": "Is it possible to purchase a router?",
+                "text": "Yes, you can purchase a modern Wi-Fi 6 router with support for gigabit speeds. We offer both equipment purchase and rental with monthly payments. Discounts on equipment apply for connections for a year or more."
+            },
+            {
+                "id": 5,
+                "title": "Does support work 24/7?",
+                "text": "Yes, our technical support service works around the clock without days off. You can contact us by phone 8-800-XXX-XX-XX, via online chat on the website, or through the mobile application. Average response time is less than 3 minutes."
+            },
+            {
+                "id": 6,
+                "title": "How to choose a tariff?",
+                "text": "We offer tariffs for different needs: from basic for home use to professional for business. Our website has a tariff calculator that will help you choose the optimal option. You can also get a free consultation from a specialist."
+            },
+            {
+                "id": 7,
+                "title": "Can I connect online?",
+                "text": "Yes, full online connection is available for most regions. You need to fill out a form on the website, choose a tariff and a convenient connection time. Our technician will arrive at the appointed time with the necessary equipment and set everything up."
+            }
+        ]
+    },
+    "internetAnimation": {
+        "title": {
+            "before": "Unlimited internet for",
+            "middle": "or",
+            "after": ""
+        },
+        "home": "home",
+        "office": "office",
+        "homeRocket": "Rocket flying to home",
+        "officeRocket": "Rocket flying to office"
+    },
+    "internetTariff": {
+        "items": [
+            {
+                "id": 1,
+                "title": "Unlim Tariff",
+                "description": "Awesome speed and unlimited possibilities",
+                "iconKey": "infinity",
+                "alt": "Unlimited internet icon"
+            },
+            {
+                "id": 2,
+                "title": "Wi-Fi plus Tariff",
+                "description": "Carefree tariff. Wi-Fi router for free",
+                "iconKey": "handGiftTariff",
+                "alt": "Free Wi-Fi router icon"
+            },
+            {
+                "id": 3,
+                "title": "Tabarruk and Discount Tariff",
+                "description": "For our beloved grandparents",
+                "iconKey": "tabarruk",
+                "alt": "Senior citizen discount icon"
+            },
+            {
+                "id": 4,
+                "title": "Study Tariff",
+                "description": "Internet for students",
+                "iconKey": "backpack",
+                "alt": "Student backpack icon"
+            }
+        ]
+    },
+    "tariffPlans": {
+        "mainTitle": "Tariff Plans",
+        "common": {
+            "button": "Offer",
+            "end": "Choose a tariff and click the button",
+            "endButton": "Connect",
+            "mbps": "mbps",
+            "tariffHead": {
+                "name": "Name",
+                "price": "Monthly payment"
+            }
+        },
+        "unlim": {
+            "title": "Unlim",
+            "subTitle": "The 'Unlim' tariff can be connected by everyone who wants the fastest internet access.",
+            "tariffHead": {
+                "day": "9:00 — 00:00",
+                "night": "00:00 — 9:00 + weekends"
+            },
+            "tariffs": {
+                "1": { "name": "Unlim 10", "price": "99,000 soums" },
+                "2": { "name": "Unlim 20", "price": "125,000 soums" },
+                "3": { "name": "Unlim 30", "price": "160,000 soums" },
+                "4": { "name": "Unlim 40", "price": "215,000 soums" },
+                "5": { "name": "Unlim 50", "price": "250,000 soums" },
+                "6": { "name": "Unlim 60", "price": "285,000 soums" },
+                "7": { "name": "Unlim 70", "price": "315,000 soums" },
+                "8": { "name": "Unlim 80", "price": "350,000 soums" },
+                "9": { "name": "Unlim 90", "price": "385,000 soums" },
+                "10": { "name": "Unlim 100", "price": "425,000 soums" },
+                "11": { "name": "Unlim 500", "price": "2,500,000 soums" }
+            }
+        },
+        "wifiPlus": {
+            "title": "Wi-Fi plus",
+            "subTitle": "Wi-Fi router for free.",
+            "addSubTitle": "When choosing the 'Wi-Fi Router' (model of the company's choice), the subscriber agrees to use the specified tariff plan for at least one year. During the equipment usage period, subscribers can change their tariff plans only to tariff plans from the 'Wi-Fi plus' series;",
+            "note": "* In case of early termination of the contract, the subscriber must return the router in full configuration or pay the cost of the router;",
+            "tariffHead": {
+                "day": "Internet speed",
+                "night": "Tas-IX speed"
+            },
+            "tariffs": {
+                "1": { "name": "Wi-Fi plus 10", "price": "115,000 soums" },
+                "2": { "name": "Wi-Fi plus 20", "price": "140,000 soums" },
+                "3": { "name": "Wi-Fi plus 30", "price": "175,000 soums" },
+                "4": { "name": "Wi-Fi plus 40", "price": "230,000 soums" },
+                "5": { "name": "Wi-Fi plus 50", "price": "265,000 soums" },
+                "6": { "name": "Wi-Fi plus 60", "price": "300,000 soums" },
+                "7": { "name": "Wi-Fi plus 70", "price": "330,000 soums" },
+                "8": { "name": "Wi-Fi plus 80", "price": "365,000 soums" },
+                "9": { "name": "Wi-Fi plus 90", "price": "400,000 soums" },
+                "10": { "name": "Wi-Fi plus 100", "price": "440,000 soums" }
+            }
+        },
+        "tabarruk": {
+            "title": "Tabarruk",
+            "subTitle": "The 'Tabarruk' tariff can be connected by all pensioners without exception.",
+            "addSubTitle": "The only simple condition is to present a pension book (pension certificate) when connecting.",
+            "tariffHead": {
+                "day": "Internet speed",
+                "night": "Tas-IX speed"
+            },
+            "tariffs": {
+                "1": { "name": "Tabarruk 5", "price": "30,000 soums" },
+                "2": { "name": "Tabarruk 10", "price": "55,000 soums" }
+            }
+        },
+        "discount": {
+            "title": "Discount",
+            "subTitle": "The 'Discount' tariff can be connected by citizens with low financial status (low-income) and citizens with disabilities.",
+            "addSubTitle": "The only simple condition is to present the appropriate supporting document when connecting.",
+            "tariffHead": {
+                "day": "Internet speed",
+                "night": "Tas-IX speed"
+            },
+            "tariffs": {
+                "1": { "name": "Discount 5", "price": "20,000 soums" },
+                "2": { "name": "Discount 10", "price": "30,000 soums" }
+            }
+        },
+        "study": {
+            "title": "Study",
+            "subTitle": "The 'STUDY' tariff can be connected by all students of secondary special and higher educational institutions without exception.",
+            "addSubTitle": "The only simple condition is to present the appropriate supporting document when connecting.",
+            "tariffHead": {
+                "day": "Internet speed",
+                "night": "Tas-IX speed"
+            },
+            "tariffs": {
+                "1": { "name": "Study 5", "price": "50,000 soums" },
+                "2": { "name": "Study 10", "price": "60,000 soums" },
+                "3": { "name": "Study 15", "price": "70,000 soums" },
+                "4": { "name": "Study 20", "price": "80,000 soums" }
+            },
+            "endTitle": "*this tariff has speed limitations for access to social networks and entertainment portals outside the Tas-IX network zone."
+        }
+    },
+    "tariffUniversal": {
+        "title": "On all tariff plans:",
+        "imageAlt": "Tariff plans illustration",
+        "items": [
+            {
+                "id": 1,
+                "title": "100",
+                "description": "for subscribers connected via FTTB technology up to 100 Mbps"
+            },
+            {
+                "id": 2,
+                "title": "10",
+                "description": "for subscribers connected via ADSL technology up to 10 Mbps"
+            },
+            {
+                "id": 3,
+                "title": "∞",
+                "description": "traffic in the TAS-IX network and «Sharq Telekom» network is not charged;"
+            },
+            {
+                "id": 4,
+                "title": "3",
+                "description": "connection is made within three working days;"
+            }
+        ]
+    },
+    "account": {
+        "title": "Personal Account",
+        "serviceStatus": "Service status",
+        "statusActive": "Active",
+        "changePassword": "Change password",
+        "changePasswordAlt": "Change password icon",
+        "logout": "Logout",
+        "logoutAlt": "Logout icon",
+        "reminder": "Reminder: pay for the service by the 1st (10 days left)",
+        "payButton": "Pay",
+        "additionalServicesTitle": "Additional services",
+        "showMore": "Show more",
+        "showLess": "Show less",
+        "clientsData": [
+            {
+                "personal": {
+                    "title": "Personal data:",
+                    "data": [
+                        { "label": "Client number (ID):", "value": "43865" },
+                        { "label": "Registration date: 23.07.2021" },
+                        { "label": "Login:", "value": "shsts2341581" },
+                        { "label": "Connection point ID: 38925" }
+                    ]
+                },
+                "clientInformation": {
+                    "title": "Client information:",
+                    "data": [
+                        { "label": "Full name: Login Testoviy Adsl" },
+                        { "label": "Address: Uzbekistan, Tashkent city," },
+                        { "label": " Hamid Abdullaev street, 10 bldg., 12 apt" },
+                        { "label": "Mirzo-Ulugbek district," },
+                        { "label": "Passport number: AA 1234567" },
+                        { "label": "Phone: +998 99 999 99 99" },
+                        { "label": "E-mail: n@st.uz" }
+                    ]
+                },
+                "includedServices": {
+                    "title": "Included services:",
+                    "data": [
+                        { "label": "Service name:", "value": "Home Internet", "type": "link" },
+                        { "label": "Tariff:", "value": "Unlim 500" },
+                        { "label": "Traffic limit: unlimited" },
+                        { "label": "", "value": "All services", "type": "link" }
+                    ]
+                },
+                "personalStatus": {
+                    "title": "Account status:",
+                    "data": [
+                        { "label": "", "value": "Financial history", "type": "link" },
+                        {
+                            "label": "Account status at the beginning of the current billing period: 0.00"
+                        },
+                        { "label": "Current account status: 0.00" },
+                        { "label": "Expenses in the current billing period: 0.00" }
+                    ]
+                }
+            }
+        ],
+        "additionalServices": [
+            {
+                "title": "TURBO Speed",
+                "text": "The service provides an increase in Internet access speed. The service is available only to individuals.",
+                "button": "Increase"
+            },
+            {
+                "title": "Reservation",
+                "text": "Reservation is provided from the 1st day of the next month for up to 2 months if the client has sufficient funds in the account.",
+                "button": "Activate"
+            },
+            {
+                "title": "Credit payment",
+                "text": "The service implies temporary access to the Internet without advance payment, valid until the end of the current month. The service is provided free of charge and is available only to individuals.",
+                "button": "Activate"
+            },
+            {
+                "title": "SMS notification",
+                "text": "The service includes SMS notifications. More details",
+                "button": "Connect"
+            }
+        ],
+        "serviceCall": {
+            "title": "Technical specialist call:",
+            "description": "Call cost: 42,104 soums",
+            "button": "Call"
+        }
+    },
+    "personalAccount": {
+        "title": "Login to account",
+        "login": "Login",
+        "password": "Password",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Login",
+        "logoAlt": "Company logo",
+        "showPassword": "Show password",
+        "hidePassword": "Hide password",
+        "errors": {
+            "loginFormat": "Login must be in example@gmail.com format",
+            "passwordLength": "Password must be at least 6 characters (letters or numbers)"
+        }
+    },
+    "recovery": {
+        "title": "Password Recovery",
+        "registrationId": "Customer Registration Number (ID)",
+        "login": "Login",
+        "email": "Email",
+        "back": "Back",
+        "submit": "Send",
+        "logoAlt": "Company logo",
+        "submissionMessage": "Password recovery request has been sent. Check your email."
+    },
+    "addServices": {
+        "title": "Additional types of services",
+        "items": [
+            {
+                "title": "Platinum number",
+                "text": "(78) 113 AA AA",
+                "button": "Connect",
+                "iconKey": "platina",
+                "alt": "Platinum number icon"
+            },
+            {
+                "title": "Golden number",
+                "text": "(78) 113 AA AA",
+                "textTwo": "(78) 113 AB AB",
+                "textThree": "(78) 113 AB BA",
+                "button": "Connect",
+                "iconKey": "golden",
+                "alt": "Golden number icon"
+            },
+            {
+                "title": "Silver number",
+                "text": "(78) 113 AB CD,",
+                "textTwo": "(78) 113 A0 B0",
+                "textThree": "(78) 113 A0 00,",
+                "textFour": "(78) 113 00 0A",
+                "button": "Connect",
+                "iconKey": "serebro",
+                "alt": "Silver number icon"
+            },
+            {
+                "title": "Number change",
+                "description": "Change phone number at subscriber's request",
+                "button": "Connect"
+            }
+        ]
+    },
+    "advantages": {
+        "title": "Main advantages",
+        "items": [
+            {
+                "title": "Connection establishment time",
+                "text": "reduction of connection establishment time;"
+            },
+            {
+                "title": "Universal use of lines",
+                "text": "Ability to conduct both telephone conversations and data transmission over the same lines;"
+            },
+            {
+                "title": "High sound quality",
+                "text": "provision of additional services;"
+            },
+            {
+                "title": "30 simultaneous connections",
+                "text": "Over one subscriber line, 30 connections can be established simultaneously."
+            }
+        ]
+    },
+    "phoneAnimation": {
+        "title": "Telephony",
+        "leftPhoneAlt": "Phone on the left side",
+        "rightPhoneAlt": "Phone on the right side"
+    },
+    "isdnPlan": {
+        "common": {
+            "cta": "Offer"
+        },
+        "first": {
+            "title": "First",
+            "subTitle": "Tariff plan for ISDN telephony",
+            "services": [
+                {
+                    "title": "Providing access to the public network with allocation of a channel",
+                    "price": "970,000 soums",
+                    "note": "Tariffs do not include financing of work on strengthening inter-station communication lines, as well as the cost of work on organizing connecting lines (digital channels) between switching equipment of departmental PBX owners and local telephone network PBX."
+                },
+                {
+                    "title": "Monthly rental fee for PRI ISDN digital channel (full or partial)",
+                    "price": "97,000 soums",
+                    "badge": "2 numbers free"
+                },
+                {
+                    "title": "Local calls",
+                    "price": "Free"
+                },
+                {
+                    "title": "Fee for allocation of additional numbers",
+                    "price": "210,518 soums"
+                },
+                {
+                    "title": "Monthly subscription fee for each additional allocated number",
+                    "price": "2,105 soums"
+                },
+                {
+                    "title": "Cost of 1 minute of outgoing call to regions of the Republic of Uzbekistan",
+                    "price": "99 soums"
+                }
+            ]
+        }
+    },
+    "ngnPlan": {
+        "common": {
+            "offerLink": "Offer",
+            "tariffHead": {
+                "name": "Service type",
+                "price": "Price"
+            },
+            "buttonText": "Connect"
+        },
+        "legal": {
+            "title": "For legal entities",
+            "subTitle": "For corporate clients",
+            "note": "** Device provision is not included in the connection cost.",
+            "tariffs": {
+                "0": {
+                    "name": "Connection**",
+                    "price": "97,000 soums"
+                },
+                "1": {
+                    "name": "Subscription fee",
+                    "price": "55,000 soums"
+                },
+                "2": {
+                    "name": "Reservation",
+                    "price": "20,000 soums"
+                },
+                "3": {
+                    "name": "Reconnection",
+                    "price": "97,000 soums"
+                },
+                "4": {
+                    "name": "Specialist call for equipment installation and setup",
+                    "price": "50,000 soums"
+                }
+            }
+        },
+        "individual": {
+            "title": "For individuals",
+            "subTitle": "For home use",
+            "note": "** Device provision is not included in the connection cost.",
+            "tariffs": {
+                "0": {
+                    "name": "Connection**",
+                    "period": "One-time",
+                    "price": "97,000 soums"
+                },
+                "1": {
+                    "name": "Subscription fee",
+                    "period": "Monthly",
+                    "price": "30,000 soums"
+                },
+                "2": {
+                    "name": "Reservation",
+                    "period": "Monthly, for up to 6 months",
+                    "price": "10,000 soums"
+                },
+                "3": {
+                    "name": "Reconnection",
+                    "period": "One-time",
+                    "price": "97,000 soums"
+                },
+                "4": {
+                    "name": "Specialist call for equipment installation and setup",
+                    "period": "One-time",
+                    "price": "50,000 soums"
+                }
+            }
+        }
+    },
+    "tariffPhone": {
+        "title": "Service tariffs",
+        "isdnDefaultTitle": "PRI ISDN",
+        "ngnDefaultTitle": "NGN",
+        "defaultButton": "Connect",
+        "selectType": "Select telephony type",
+        "tariffHead": {
+            "name": "Service types",
+            "price": "Price"
+        }
+    },
+    "phone": {
+        "isdnTitle": {
+            "line1": "ISDN telephony",
+            "line2": "Digital telephony"
+        },
+        "ngnTitle": {
+            "line1": "NGN telephony",
+            "line2": "Multiservice communication networks"
+        },
+        "description": "Company \"Sharq Telekom\" provides its clients with a full range of telecommunication services, primarily — the ability to obtain and use an unlimited number of subscriber numbers (including from PBX-113), using both dedicated lines and existing subscriber telephone communications, or other data transmission channels."
+    },
+    "footer": {
+        "personalAccount": "Personal Account",
+        "coverageArea": "Coverage Area",
+        "legalEntities": "For legal entities",
+        "salesDepartment": "Sales Department",
+        "technicalSupport": "Technical Support",
+        "fax": "Fax",
+        "copyright": "©Sharkq Telecom {{year}}. All rights reserved. Services license provided by ",
+        "ginsic": "GINSIC",
+        "aboutCompany": "About Company",
+        "telephony": "Telephony",
+        "internet": "Internet",
+        "vacancies": "Vacancies",
+        "faq": "F.A.Q",
+        "contacts": "Contacts"
+    }
+}

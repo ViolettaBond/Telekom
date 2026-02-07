@@ -1,0 +1,972 @@
+{
+    "header": {
+        "about": "Kompaniya haqida",
+        "internet": "Internet",
+        "phone": "Telefoniya",
+        "hosting": "Hosting",
+        "account": "Shaxsiy kabinet"
+    },
+
+    "services": {
+        "title_parts": {
+            "before": "",
+            "middle": " yoki ",
+            "after": " uchun"
+        },
+        "home": "uy",
+        "office": "ofis",
+        "items": [
+            {
+                "title": "Yuqori tezlikdagi",
+                "titleColor": "internet",
+                "button": "Ulanish",
+                "buttonSecond": "Tarif rejalari",
+                "description": "Qabul qilinganidek, chet manbalardan ko'chirilgan, zamonaviy tadqiqotlar insoniy etika va axloq normalarini buzish deb e'lon qilinishi mumkin. Asosiy xatti-harakatlar sxemalarini hisobga olgan holda, faoliyatimizning doimiy axborot-propaganda ta'minoti imkoniyatli istiqbollarni joriy qilish va modernizatsiya qilish jarayonini olib keladi."
+            },
+            {
+                "title": "Sifatli",
+                "titleColor": "telefoniya",
+                "button": "Ulanish",
+                "buttonSecond": "Tarif rejalari",
+                "description": "Hayot sifatini oshirishga intilishlarida ular yuqori texnologik jamiyat qurilishi kontseptsiyasi imkoniyatli istiqbollar majmuasini hisobga olgan holda bir qator favqulodda tadbirlarni ishlab chiqish rejasiga kiritish zaruratini yaratishini unutishadi."
+            },
+            {
+                "title": "Har xil turdagi",
+                "titleColor": "televidenie Sharq TV",
+                "button": "Ulanish",
+                "buttonSecond": "Batafsil",
+                "description": "Maqsadli auditoriya vakillarining yuqori darajadagi jalb qilinishi oddiy faktning aniq dalilidir: doimiy miqdoriy o'sish va faoliyat sohamiz innovatsion boshqaruv usullari uchun hal qiluvchi ahamiyatga ega. Xuddi ijtimoiy-iqtisodiy rivojlanish mavjud moliyaviy va ma'muriy shartlarning imkoniyatlari haqida gapirgandek."
+            },
+            {
+                "title": "Ishonchli",
+                "titleColor": "hosting",
+                "button": "Ulanish",
+                "buttonSecond": "Hosting turlari",
+                "description": "Xalqaro holatni hisobga olgan holda, ichki tuzilmani mustahkamlash va rivojlantirish keng doiradagi (mutaxassislarga) tegishli sharoitlarni faollashtirish shakllantirishda ishtirok etishni ta'minlaydi."
+            }
+        ]
+    },
+
+    "slider": {
+        "slides": [
+            {
+                "id": 1,
+                "highlight": "first",
+                "title": "«Apelsin Bonus» Aksiyasi",
+                "titleWidth": 30,
+                "button": "Batafsil",
+                "description": "«Apelsin» ilovasi orqali «SHARQ TELEKOM» MCHJ xizmatlarini to'lashda to'ldirish summasining 3% (uch foiz) miqdorida Bonus taqdim etiladi (pul mablag'larini hisobga olish summasi).",
+                "data": "14 sentabr 2020",
+                "navigationItems": [
+                    {
+                        "id": 1,
+                        "title": "Yangiliklar va aksiyalar",
+                        "icon": "fire"
+                    },
+                    {
+                        "id": 2,
+                        "title": "Texn. ishlar"
+                    },
+                    {
+                        "id": 3,
+                        "title": "Foydali"
+                    },
+                    {
+                        "id": 4,
+                        "title": "Foydali"
+                    },
+                    {
+                        "id": 5,
+                        "title": "Foydali"
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "highlight": "last",
+                "title": "Hurmatli abonentlar",
+                "titleWidth": 28,
+                "button": "Batafsil",
+                "description": "«Kiberxavfsizlik markazi» DUK xabariga ko'ra, internet tarmog'ining milliy segmentida chiqadigan tahdidlar soni oshmoqda (botnetlar, spam yuborish, kompyuter viruslarini tarqatish va h.k.).",
+                "descriptionBonus": "Shu munosabat bilan, uskunaning dasturiy ta'minoti, antivirus dasturlarini muntazam yangilash zarurligiga e'tiboringizni qaratamiz",
+                "data": "14 sentabr 2020",
+                "navigationItems": [
+                    {
+                        "id": 1,
+                        "title": "Yangiliklar va aksiyalar",
+                        "icon": "fire"
+                    },
+                    {
+                        "id": 2,
+                        "title": "Texn. ishlar",
+                        "icon": "technwork"
+                    },
+                    {
+                        "id": 3,
+                        "title": "Foydali",
+                        "icon": "star"
+                    }
+                ]
+            },
+            {
+                "id": 3,
+                "highlight": "first",
+                "title": "Yangi tarif rejasi",
+                "titleWidth": 28,
+                "button": "Batafsil",
+                "description": "Kompaniya tomonidan taqdim etiladigan uskuna bilan xizmatga ulanish imkoniyati mavjud. Batafsil ma'lumotni Sotish guruhidan telefonlar orqali bilib olishingiz mumkin.",
+                "data": "12 sentabr 2020",
+                "navigationItems": [
+                    {
+                        "id": 1,
+                        "title": "Ish jadvali",
+                        "icon": "technwork"
+                    },
+                    {
+                        "id": 2,
+                        "title": "Qamrov zonasi",
+                        "icon": "star"
+                    },
+                    {
+                        "id": 3,
+                        "title": "Tarmoq holati",
+                        "icon": "fire"
+                    }
+                ]
+            }
+        ]
+    },
+
+    "tariff": {
+        "title": {
+            "line1": "Mashhur tarif.",
+            "line2": "Har doim cheksiz internet"
+        },
+        "items": [
+            {
+                "title": "30 000 so'm 5 MB/s uchun",
+                "description": "barcha nafaqaxo'rlar istisnosiz ulanishingiz mumkin.",
+                "descriptionColor": "Tarif Tabarruk 5",
+                "button": "Ulanish",
+                "hasIcon": false
+            },
+            {
+                "title": "230 000 so'm 40 MB/s uchun",
+                "description": "+ Wi-Fi router bepul.",
+                "descriptionColor": "Tarif Wi-Fi plus 40",
+                "button": "Ulanish",
+                "hasIcon": true
+            },
+            {
+                "title": "350 000 so'm 80 MB/s uchun",
+                "description": "yuqori tezlikni arzon narxda his qiling.",
+                "descriptionColor": "Tarif Unlim 80",
+                "button": "Ulanish",
+                "hasIcon": false
+            },
+            {
+                "title": "70 000 so'm 15 MB/s uchun",
+                "description": "barcha talabalar istisnosiz ulanishingiz mumkin.",
+                "descriptionColor": "Tarif «Study 15»",
+                "button": "Ulanish",
+                "hasIcon": false
+            },
+            {
+                "title": "350 000 so'm 80 MB/s uchun",
+                "description": "yuqori tezlikni arzon narxda his qiling.",
+                "descriptionColor": "Tarif Unlim 80",
+                "button": "Ulanish",
+                "hasIcon": false
+            }
+        ]
+    },
+
+    "vacancy": {
+        "title": "Vakansiyalar",
+        "buttons": {
+            "hh": "hh.uz havolasi",
+            "send": "Rezyumeni yuborish"
+        },
+        "form": {
+            "title": "Fikr-mulohaza",
+            "name": "Ismingiz",
+            "phone": "Telefon raqami",
+            "email": "Elektron pochta",
+            "message": "Xabar",
+            "policy": "Yuborish orqali siz maxfiylik siyosatiga rozilik bildirasiz",
+            "submit": "Yuborish"
+        },
+        "list": [
+            {
+                "title": "Menejer",
+                "content": "Ish tajribasi talabi: 3–6 yil",
+                "employment": "To'liq bandlik, to'liq ish kuni",
+                "responsibilities": "Majburiyatlari:",
+                "p1": "1. Buxgalteriya hisobi va xo'jalik operatsiyalari majburiyatlarini boshqarish nazoratini amalga oshirish.",
+                "p2": "2. Pul mablag'larining kirim va chiqimlarining operativ hisobini yuritish.",
+                "p3": "3. Moliyaviy intizomni ta'minlash bo'yicha tadbirlarni ishlab chiqishda ishtirok etish.",
+                "p4": "4. Hisobot foydalanuvchilariga ishonchli buxgalteriya ma'lumotlarini taqdim etish.",
+                "p5": "5. Soliq hisob-kitoblarini hisobga olish.",
+                "p6": "6. Buxgalteriya hisobi usullarini aniqlashda ishtirok etish.",
+                "p7": "7. Hisobot tuzish uchun ma'lumotlarni tayyorlash.",
+                "p8": "8. Buxgalteriya hujjatlarining saqlanishini ta'minlash.",
+                "p9": "9. Moliyaviy-iqtisodiy faoliyatning iqtisodiy tahlilida ishtirok etish.",
+                "p10": "10. Buxgalteriya ma'lumotlari bazasini shakllantirish va yuritish.",
+                "p11": "11. Hisob-kitob jarayonlarini avtomatlashtirishda ishtirok etish.",
+                "requirements": "Talablar:",
+                "gender": "1. Jinsi: muhim emas;",
+                "education": "2. Ma'lumoti: oliy (iqtisodiy);",
+                "experience": "3. Ish tajribasi: kamida 5 yil;",
+                "language": "4. Tillar bilishi: rus, ingliz/ozbek;",
+                "knowledge": "5. Kompyuter bilimi, 1С Buxgalteriya 8.3;",
+                "ACCA": "6. Xalqaro sertifikatlar qadrlanadi;",
+                "conditions": "Shartlar:",
+                "work": "1. 5 kunlik ish haftasi;",
+                "office": "2. Shahar markazida ofis;",
+                "official": "3. Rasmiy ishga qabul qilish;",
+                "company": "4. Chet el kompaniyasi;"
+            },
+            {
+                "title": "IT mutaxassisi",
+                "content": "Ish tajribasi talabi: 1–3 yil",
+                "employment": "To'liq bandlik, to'liq ish kuni",
+                "responsibilities": "Majburiyatlari:",
+                "p1": "1. Server va ish stansiyalarini qo'llab-quvvatlash va boshqarish.",
+                "p2": "2. Dasturiy ta'minotni o'rnatish, sozlash va yangilash.",
+                "p3": "3. Mahalliy tarmoq va internet ulanishining barqaror ishlashini ta'minlash.",
+                "p4": "4. Uskuna va dasturiy nosozliklarini tashxislash va bartaraf etish.",
+                "p5": "5. Axborot xavfsizligi va ma'lumotlarni zaxiralashni ta'minlash.",
+                "p6": "6. Texnik hujjatlarni yuritish.",
+                "p7": "7. Xodimlarni IT tizimlaridan foydalanish bo'yicha maslahat berish.",
+                "p8": "8. Yangi IT yechimlarini joriy etishda ishtirok etish.",
+                "p9": "9. Uskuna va xizmatlarning ishlashini monitoring qilish.",
+                "p10": "10. Podryadchilar va provayderlar bilan o'zaro hamkorlik.",
+                "p11": "11. Korporativ axborot tizimlarini qo'llab-quvvatlash.",
+                "requirements": "Talablar:",
+                "gender": "1. Jinsi: muhim emas;",
+                "education": "2. Ma'lumoti: oliy / o'rta maxsus (IT);",
+                "experience": "3. Ish tajribasi: 1 yildan;",
+                "language": "4. Rus tili, ingliz tili - qadrlanadi;",
+                "knowledge": "5. Windows, tarmoq texnologiyalari, ma'lumotlar bazalarini bilish;",
+                "ACCA": "6. IT sohasidagi sertifikatlar qadrlanadi;",
+                "conditions": "Shartlar:",
+                "work": "1. 5 kunlik ish haftasi;",
+                "office": "2. Ofisdagi ish;",
+                "official": "3. Rasmiy ishga qabul qilish;",
+                "company": "4. Barqaror kompaniya;"
+            },
+            {
+                "title": "Muhandis",
+                "content": "Ish tajribasi talabi: 2–5 yil",
+                "employment": "To'liq bandlik, to'liq ish kuni",
+                "responsibilities": "Majburiyatlari:",
+                "p1": "1. Texnik hujjatlarni ishlab chiqish va tahlil qilish.",
+                "p2": "2. Muhandislik va texnik ishlarni bajarishni nazorat qilish.",
+                "p3": "3. Texnik hisob-kitoblar va sinovlarni o'tkazish.",
+                "p4": "4. Uskunalarni loyihalash va modernizatsiya qilishda ishtirok etish.",
+                "p5": "5. Texnik standartlarga rioya qilishni nazorat qilish.",
+                "p6": "6. Podryad tashkilotlar bilan o'zaro hamkorlik.",
+                "p7": "7. Uskuna nosozliklarining sabablarini tahlil qilish.",
+                "p8": "8. Bajarilgan ishlar bo'yicha hisobotlar tayyorlash.",
+                "p9": "9. Yangi texnologiyalarni joriy etishda ishtirok etish.",
+                "p10": "10. Ishlab chiqarish jarayonlarini optimallashtirish.",
+                "p11": "11. Mehnatni muhofaza qilish normalariga rioya qilish.",
+                "requirements": "Talablar:",
+                "gender": "1. Jinsi: muhim emas;",
+                "education": "2. Oliy texnik ma'lumot;",
+                "experience": "3. Ish tajribasi: 2 yildan;",
+                "language": "4. Rus tilini bilish;",
+                "knowledge": "5. Maxsus dasturlar va standartlarni bilish;",
+                "ACCA": "6. Sertifikatlar qadrlanadi;",
+                "conditions": "Shartlar:",
+                "work": "1. 5 kunlik ish haftasi;",
+                "office": "2. Zamonaviy ofis;",
+                "official": "3. Rasmiy ishga qabul qilish;",
+                "company": "4. Barqaror kompaniya;"
+            },
+            {
+                "title": "Marketingchi",
+                "content": "Ish tajribasi talabi: 1–3 yil",
+                "employment": "To'liq bandlik, to'liq ish kuni",
+                "responsibilities": "Majburiyatlari:",
+                "p1": "1. Marketing strategiyalarini ishlab chiqish va amalga oshirish.",
+                "p2": "2. Bozor va raqobat muhitini tahlil qilish.",
+                "p3": "3. Reklama kampaniyalarini rejalashtirish va ishga tushirish.",
+                "p4": "4. Ijtimoiy tarmoqlar va raqamli kanallarni boshqarish.",
+                "p5": "5. Marketing materiallarini tayyorlash.",
+                "p6": "6. Reklama byudjetini nazorat qilish.",
+                "p7": "7. Marketing faoliyatining samaradorligini tahlil qilish.",
+                "p8": "8. Podryadchilar bilan o'zaro hamkorlik.",
+                "p9": "9. Kompaniya brendini rivojlantirishda ishtirok etish.",
+                "p10": "10. Hisobotlar tayyorlash.",
+                "p11": "11. Bozor tendensiyalarini monitoring qilish.",
+                "requirements": "Talablar:",
+                "gender": "1. Jinsi: muhim emas;",
+                "education": "2. Ma'lumoti: marketing / iqtisod;",
+                "experience": "3. Ish tajribasi: 1 yildan;",
+                "language": "4. Rus, ingliz - qadrlanadi;",
+                "knowledge": "5. Raqamli vositalarni bilish;",
+                "ACCA": "6. Sertifikatlar qadrlanadi;",
+                "conditions": "Shartlar:",
+                "work": "1. 5 kunlik ish haftasi;",
+                "office": "2. Ofisdagi ish;",
+                "official": "3. Rasmiy ishga qabul qilish;",
+                "company": "4. Rivojlanayotgan kompaniya;"
+            },
+            {
+                "title": "Call markazi xodimi",
+                "content": "Ish tajribasi talab qilinmaydi",
+                "employment": "To'liq bandlik, smena jadvali",
+                "responsibilities": "Majburiyatlari:",
+                "p1": "1. Kiruvchi va chiqadigan qo'ng'iroqlarni qabul qilish.",
+                "p2": "2. Mijozlarni kompaniya xizmatlari bo'yicha maslahatlash.",
+                "p3": "3. Murojaat va arizalarni qayta ishlash.",
+                "p4": "4. Mijozlar ma'lumotlar bazasini yuritish.",
+                "p5": "5. Murojaat va shikoyatlarni qayd etish.",
+                "p6": "6. Xizmat ko'rsatish standartlariga rioya qilish.",
+                "p7": "7. Ichki tizimlar bilan ishlash.",
+                "p8": "8. Murakkab murojaatlarni mutaxassislarga topshirish.",
+                "p9": "9. Xizmat sifatini nazorat qilish.",
+                "p10": "10. Hisobotlar tayyorlash.",
+                "p11": "11. Korporativ reglamentlarga rioya qilish.",
+                "requirements": "Talablar:",
+                "gender": "1. Jinsi: muhim emas;",
+                "education": "2. Ma'lumoti: o'rta ma'lumotdan past bo'lmagan;",
+                "experience": "3. Ish tajribasi: qadrlanadi;",
+                "language": "4. Savodli rus nutqi;",
+                "knowledge": "5. Kompyuterdan ishonchli foydalanish;",
+                "ACCA": "6. O'qitish ta'minlanadi;",
+                "conditions": "Shartlar:",
+                "work": "1. Smena jadvali;",
+                "office": "2. Qulay ofis;",
+                "official": "3. Rasmiy ishga qabul qilish;",
+                "company": "4. Barqaror kompaniya;"
+            }
+        ]
+    },
+    "about": {
+        "title": "Kompaniya haqida",
+        "description1": "Sharq Telekom kompaniyasi 2003 yil iyul oyida faoliyatini boshlagan. Bugungi kunda O'zbekistonda ma'lumot uzatish tarmoqlarining yetakchi operatorlaridan biridir.",
+        "description2": "Kompaniya zamonaviy darajada xizmat ko'rsatish va yangi loyihalarni amalga oshirish uchun zarur texnik potentsialga ega.",
+        "newEra": "Yangi davr",
+        "description3": "Axborot va kommunikatsiya texnologiyalari davrining kelishi bilan har birimiz jahon axborot jamiyatiga kirish bo'limida turibmiz va bu fonda Sharq Telekom kompaniyasining mijozlarimiz tomonidan qo'yilgan eng yuqori talablarga javob berish istagi butunlay tabiiydir.",
+        "advantagesTitle1": "Sharq shamoli esdi, yordam berishni xohlayman.",
+        "advantagesTitle2": "Shamolga ishoning, u sizni maqsadga olib boradi.",
+        "productTitle": "Sarlavha",
+        "productDescription": "Tariflar va xizmatlarga olib boruvchi matn va h.k.",
+        "companyPhoto": "Sharq Telekom ofisi",
+        "gridBlock": [
+            {
+                "id": 1,
+                "title": "Sharqona odob",
+                "description": "Va yana, faqat sintetik ravishda boshlangan institutsionalizatsiya g'alabasining aniq belgilari assotsiativ ravishda tarmoqlar bo'yicha taqsimlanadi."
+            },
+            {
+                "id": 2,
+                "title": "Moslashuvchanlik",
+                "description": "Va yana, faqat sintetik ravishda boshlangan institutsionalizatsiya g'alabasining aniq belgilari assotsiativ ravishda tarmoqlar bo'yicha taqsimlanadi."
+            },
+            {
+                "id": 3,
+                "title": "Qulayliklar",
+                "description": "Va yana, faqat sintetik ravishda boshlangan institutsionalizatsiya g'alabasining aniq belgilari assotsiativ ravishda tarmoqlar bo'yicha taqsimlanadi."
+            },
+            {
+                "id": 4,
+                "title": "Narxlar",
+                "description": "Va yana, faqat sintetik ravishda boshlangan institutsionalizatsiya g'alabasining aniq belgilari assotsiativ ravishda tarmoqlar bo'yicha taqsimlanadi."
+            },
+            {
+                "id": 5,
+                "title": "Tezlik",
+                "description": "Va yana, faqat sintetik ravishda boshlangan institutsionalizatsiya g'alabasining aniq belgilari assotsiativ ravishda tarmoqlar bo'yicha taqsimlanadi."
+            },
+            {
+                "id": 6,
+                "title": "Qo'llab-quvvatlash",
+                "description": "Va yana, faqat sintetik ravishda boshlangan institutsionalizatsiya g'alabasining aniq belgilari assotsiativ ravishda tarmoqlar bo'yicha taqsimlanadi."
+            }
+        ],
+        "gridProductBlock": [
+            {
+                "id": 1,
+                "title": "Uy uchun Internet",
+                "description": "Umuman olganda, albatta, doimiy miqdoriy o'sish va bizning faoliyatimiz sohasi"
+            },
+            {
+                "id": 2,
+                "title": "Ofis uchun Internet",
+                "description": "Umuman olganda, albatta, doimiy miqdoriy o'sish va bizning faoliyatimiz sohasi"
+            },
+            {
+                "id": 3,
+                "title": "Telefoniya",
+                "description": "Umuman olganda, albatta, doimiy miqdoriy o'sish va bizning faoliyatimiz sohasi"
+            },
+            {
+                "id": 4,
+                "title": "Sharq TV",
+                "description": "Umuman olganda, albatta, doimiy miqdoriy o'sish va bizning faoliyatimiz sohasi"
+            },
+            {
+                "id": 5,
+                "title": "Hosting",
+                "description": "Umuman olganda, albatta, doimiy miqdoriy o'sish va bizning faoliyatimiz sohasi"
+            },
+            {
+                "id": 6,
+                "title": "VDS",
+                "description": "Umuman olganda, albatta, doimiy miqdoriy o'sish va bizning faoliyatimiz sohasi"
+            }
+        ]
+    },
+    "faq": {
+        "title": "Foydali ma'lumot",
+        "sidebarItems": [
+            {
+                "text": "Internet",
+                "link": "/internet"
+            },
+            {
+                "text": "Telefoniya",
+                "link": "/phone"
+            },
+            {
+                "text": "Hosting",
+                "link": "/hosting"
+            },
+            {
+                "text": "Foydali ma'lumot",
+                "link": "/faq"
+            },
+            {
+                "text": "Takliflar",
+                "link": "/offers"
+            }
+        ]
+    },
+    "askedQuestions": {
+        "title": "Tez-tez beriladigan savollar",
+        "items": [
+            {
+                "id": 1,
+                "title": "Qanday ulanaman?",
+                "text": "Siz veb-saytimizda ariza qoldirish, issiq liniya raqamiga qo'ng'iroq qilish yoki eng yaqin savdo ofisiga murojaat qilish orqali ulanishingiz mumkin. Mutaxassisimiz mos tarifni tanlab, ulanish vaqtini kelishib oladi."
+            },
+            {
+                "id": 2,
+                "title": "Yangi tarifga qanday o'taman?",
+                "text": "Umuman olganda, albatta, doimiy miqdoriy o'sish va bizning faoliyat sohamiz birinchi o'ringa qo'yilgan talablarga imkon bermaydi. Xuddi shunday, tashkilotning mustahkam tuzilishi o'z miqyosi va buyukligi bilan hayratga soladigan tajribalar uchun asos yaratadi."
+            },
+            {
+                "id": 3,
+                "title": "Ulanish uchun hujjatlar",
+                "text": "Jismoniy shaxslar uchun pasport va INN talab qilinadi. Yuridik shaxslar uchun - tashkil etuvchi hujjatlar to'plami, Yagona davlat yuridik shaxslar reestridan chiqarib berilgan ma'lumotnoma va vakil uchun vakolatnoma. Hujjatlar ning batafsil ro'yxati veb-saytimizning 'Ulanish' bo'limida mavjud."
+            },
+            {
+                "id": 4,
+                "title": "Router sotib olish imkoniyati bormi?",
+                "text": "Ha, siz gigabit tezliklarini qo'llab-quvvatlovchi zamonaviy Wi-Fi 6 routerini sotib olishingiz mumkin. Biz jihozni sotib olish va oylik to'lov bilan ijaraga berishni taklif qilamiz. Bir yil yoki undan ko'proq muddatga ulanish uchun jihozlarga chegirmalar qo'llaniladi."
+            },
+            {
+                "id": 5,
+                "title": "Qo'llab-quvvatlash xizmati 24/7 ishlaydimi?",
+                "text": "Ha, texnik qo'llab-quvvatlash xizmatimiz kun bo'yi dam olish kunlarisiz ishlaydi. 8-800-XXX-XX-XX raqamiga qo'ng'iroq qilish, veb-saytda onlayn chat orqali yoki mobil ilova orqali biz bilan bog'lanishingiz mumkin. O'rtacha javob berish vaqti 3 daqiqadan kam."
+            },
+            {
+                "id": 6,
+                "title": "Tarifni qanday tanlayman?",
+                "text": "Biz turli ehtiyojlar uchun tariflarni taklif qilamiz: uyda foydalanish uchun asosiydan tortib biznes uchun professionalgacha. Veb-saytimizda optimal variantni tanlashga yordam beradigan tarif kalkulyatori mavjud. Shuningdek, mutaxassisdan bepul maslahat olishingiz mumkin."
+            },
+            {
+                "id": 7,
+                "title": "Onlayn ulanish mumkinmi?",
+                "text": "Ha, to'liq onlayn ulanish ko'pchilik mintaqalar uchun mavjud. Siz veb-saytda shaklni to'ldirishingiz, tarifni va qulay ulanish vaqtini tanlashingiz kerak. Ustamiz belgilangan vaqtda kerakli jihozlar bilan kelib, hamma narsani sozlaydi."
+            }
+        ]
+    },
+    "internetAnimation": {
+        "title": {
+            "before": "Cheksiz internet",
+            "middle": "yoki",
+            "after": "uchun"
+        },
+        "home": "uy",
+        "office": "ofis",
+        "homeRocket": "Raketa uyga uchmoqda",
+        "officeRocket": "Raketa ofisga uchmoqda"
+    },
+
+    "internetTariff": {
+        "items": [
+            {
+                "id": 1,
+                "title": "Unlim Tarif",
+                "description": "Ajoyib tezlik va cheksiz imkoniyatlar",
+                "iconKey": "infinity",
+                "alt": "Cheksiz internet belgisi"
+            },
+            {
+                "id": 2,
+                "title": "Wi-Fi plus Tarif",
+                "description": "Beg'am tarif. Wi-Fi router bepul",
+                "iconKey": "handGiftTariff",
+                "alt": "Bepul Wi-Fi router belgisi"
+            },
+            {
+                "id": 3,
+                "title": "Tabarruk va Chegirma Tarifi",
+                "description": "Sevimli bobolarimiz va buvilariimiz uchun",
+                "iconKey": "tabarruk",
+                "alt": "Nafaqaxo'rlar uchun chegirma belgisi"
+            },
+            {
+                "id": 4,
+                "title": "Study Tarif",
+                "description": "Talabalar uchun internet",
+                "iconKey": "backpack",
+                "alt": "Talaba ryukzagi belgisi"
+            }
+        ]
+    },
+    "tariffPlans": {
+        "mainTitle": "Tarif rejalari",
+        "common": {
+            "button": "Taklif",
+            "end": "Tarifni tanlang va tugmasini bosing",
+            "endButton": "Ulanish",
+            "mbps": "mb/s",
+            "tariffHead": {
+                "name": "Nomi",
+                "price": "Oylik to'lov"
+            }
+        },
+        "unlim": {
+            "title": "Unlim",
+            "subTitle": "«Unlim» tarifini eng tez internetga kirishni xohlayan har bir kishi ulana oladi.",
+            "tariffHead": {
+                "day": "9:00 — 00:00",
+                "night": "00:00 — 9:00 + dam olish kunlari"
+            },
+            "tariffs": {
+                "1": { "name": "Unlim 10", "price": "99 000 so'm" },
+                "2": { "name": "Unlim 20", "price": "125 000 so'm" },
+                "3": { "name": "Unlim 30", "price": "160 000 so'm" },
+                "4": { "name": "Unlim 40", "price": "215 000 so'm" },
+                "5": { "name": "Unlim 50", "price": "250 000 so'm" },
+                "6": { "name": "Unlim 60", "price": "285 000 so'm" },
+                "7": { "name": "Unlim 70", "price": "315 000 so'm" },
+                "8": { "name": "Unlim 80", "price": "350 000 so'm" },
+                "9": { "name": "Unlim 90", "price": "385 000 so'm" },
+                "10": { "name": "Unlim 100", "price": "425 000 so'm" },
+                "11": { "name": "Unlim 500", "price": "2 500 000 so'm" }
+            }
+        },
+        "wifiPlus": {
+            "title": "Wi-Fi plus",
+            "subTitle": "Wi-Fi router bepul.",
+            "addSubTitle": "«Wi-Fi Router» routerini tanlaganda (kompaniya tanlagan model), abonent belgilangan tarif rejasidan kamida bir yil foydalanishga rozilik beradi. Uskunadan foydalanish muddati davomida abonentlar o'z tarif rejalarini faqat «Wi-Fi plus» seriyasidagi tarif rejalariga o'zgartirishlari mumkin;",
+            "note": "* Shartnomani muddatidan oldin bekor qilish holatida, abonent routerni to'liq komplektatsiyada qaytarishi yoki router narxini to'lashi shart;",
+            "tariffHead": {
+                "day": "Internet tezligi",
+                "night": "Tas-IX tezligi"
+            },
+            "tariffs": {
+                "1": { "name": "Wi-Fi plus 10", "price": "115 000 so'm" },
+                "2": { "name": "Wi-Fi plus 20", "price": "140 000 so'm" },
+                "3": { "name": "Wi-Fi plus 30", "price": "175 000 so'm" },
+                "4": { "name": "Wi-Fi plus 40", "price": "230 000 so'm" },
+                "5": { "name": "Wi-Fi plus 50", "price": "265 000 so'm" },
+                "6": { "name": "Wi-Fi plus 60", "price": "300 000 so'm" },
+                "7": { "name": "Wi-Fi plus 70", "price": "330 000 so'm" },
+                "8": { "name": "Wi-Fi plus 80", "price": "365 000 so'm" },
+                "9": { "name": "Wi-Fi plus 90", "price": "400 000 so'm" },
+                "10": { "name": "Wi-Fi plus 100", "price": "440 000 so'm" }
+            }
+        },
+        "tabarruk": {
+            "title": "Tabarruk",
+            "subTitle": "«Tabarruk» tarifini istisnosiz barcha nafaqaxo'rlar ulana oladi.",
+            "addSubTitle": "Yagona oddiy shart - ulanish paytida nafaqa daftarchasi (nafaqa guvohnomasi) taqdim etilishi kerak.",
+            "tariffHead": {
+                "day": "Internet tezligi",
+                "night": "Tas-IX tezligi"
+            },
+            "tariffs": {
+                "1": { "name": "Tabarruk 5", "price": "30 000 so'm" },
+                "2": { "name": "Tabarruk 10", "price": "55 000 so'm" }
+            }
+        },
+        "discount": {
+            "title": "Chegirma",
+            "subTitle": "«Chegirma» tarifini past moliyaviy holatdagi (kam ta'minlangan) fuqarolar va nogironligi bo'lgan fuqarolar ulana oladi.",
+            "addSubTitle": "Yagona oddiy shart - ulanish paytida tegishli tasdiqlovchi hujjat taqdim etilishi kerak.",
+            "tariffHead": {
+                "day": "Internet tezligi",
+                "night": "Tas-IX tezligi"
+            },
+            "tariffs": {
+                "1": { "name": "Chegirma 5", "price": "20 000 so'm" },
+                "2": { "name": "Chegirma 10", "price": "30 000 so'm" }
+            }
+        },
+        "study": {
+            "title": "Study",
+            "subTitle": "«STUDY» tarifini istisnosiz barcha o'rta maxsus va oliy o'quv yurtlari talabalari ulana oladi.",
+            "addSubTitle": "Yagona oddiy shart - ulanish paytida tegishli tasdiqlovchi hujjat taqdim etilishi kerak.",
+            "tariffHead": {
+                "day": "Internet tezligi",
+                "night": "Tas-IX tezligi"
+            },
+            "tariffs": {
+                "1": { "name": "Study 5", "price": "50 000 so'm" },
+                "2": { "name": "Study 10", "price": "60 000 so'm" },
+                "3": { "name": "Study 15", "price": "70 000 so'm" },
+                "4": { "name": "Study 20", "price": "80 000 so'm" }
+            },
+            "endTitle": "*ushbu tarifda Tas-IX tarmog'i zonasidan tashqaridagi ijtimoiy tarmoqlar va o'yin-kulgi portallariga kirish uchun tezlik cheklovi mavjud."
+        }
+    },
+    "tariffUniversal": {
+        "title": "Barcha tarif rejalarida:",
+        "imageAlt": "Tarif rejalari rasmi",
+        "items": [
+            {
+                "id": 1,
+                "title": "100",
+                "description": "FTTB texnologiyasi orqali ulangan abonentlar uchun 100 Mbit/s gacha"
+            },
+            {
+                "id": 2,
+                "title": "10",
+                "description": "ADSL texnologiyasi orqali ulangan abonentlar uchun 10 Mbit/s gacha"
+            },
+            {
+                "id": 3,
+                "title": "∞",
+                "description": "TAS-IX tarmog'i va «Sharq Telekom» tarmog'idagi trafik hisobga olinmaydi;"
+            },
+            {
+                "id": 4,
+                "title": "3",
+                "description": "ulanish uchta ish kuni ichida amalga oshiriladi;"
+            }
+        ]
+    },
+    "account": {
+        "title": "Shaxsiy kabinet",
+        "serviceStatus": "Xizmat holati",
+        "statusActive": "Faol",
+        "changePassword": "Parolni o'zgartirish",
+        "changePasswordAlt": "Parolni o'zgartirish belgisi",
+        "logout": "Chiqish",
+        "logoutAlt": "Chiqish belgisi",
+        "reminder": "Eslatma: xizmatni 1-kuniga to'lang (10 kun qoldi)",
+        "payButton": "To'lash",
+        "additionalServicesTitle": "Qo'shimcha xizmatlar",
+        "showMore": "Ko'proq ko'rsatish",
+        "showLess": "Kamroq ko'rsatish",
+        "clientsData": [
+            {
+                "personal": {
+                    "title": "Shaxsiy ma'lumotlar:",
+                    "data": [
+                        { "label": "Mijoz raqami (ID):", "value": "43865" },
+                        { "label": "Ro'yxatdan o'tish sanasi: 23.07.2021" },
+                        { "label": "Login:", "value": "shsts2341581" },
+                        { "label": "Ulanish nuqtasi ID: 38925" }
+                    ]
+                },
+                "clientInformation": {
+                    "title": "Mijoz haqida ma'lumot:",
+                    "data": [
+                        { "label": "F.I.O: Login Testoviy Adsl" },
+                        { "label": "Manzil: O'zbekiston, Toshkent shahri," },
+                        { "label": " Hamid Abdullayev ko'chasi, 10 bino, 12 kv" },
+                        { "label": "Mirzo-Ulug'bek tumani," },
+                        { "label": "Pasport raqami: AA 1234567" },
+                        { "label": "Telefon: +998 99 999 99 99" },
+                        { "label": "E-mail: n@st.uz" }
+                    ]
+                },
+                "includedServices": {
+                    "title": "Kiritilgan xizmatlar:",
+                    "data": [
+                        { "label": "Xizmat nomi:", "value": "Uy interneti", "type": "link" },
+                        { "label": "Tarif:", "value": "Unlim 500" },
+                        { "label": "Trafik chegarasi: cheksiz" },
+                        { "label": "", "value": "Barcha xizmatlar", "type": "link" }
+                    ]
+                },
+                "personalStatus": {
+                    "title": "Hisob raqami holati:",
+                    "data": [
+                        { "label": "", "value": "Moliyaviy tarix", "type": "link" },
+                        { "label": "Joriy hisob davri boshidagi hisob raqami holati: 0.00" },
+                        { "label": "Joriy hisob raqami holati: 0.00" },
+                        { "label": "Joriy hisob davridagi xarajatlar: 0.00" }
+                    ]
+                }
+            }
+        ],
+        "additionalServices": [
+            {
+                "title": "TURBO Tezlik",
+                "text": "Xizmat Internetga kirish tezligini oshirishni ta'minlaydi. Xizmat faqat jismoniy shaxslarga mavjud.",
+                "button": "Oshirish"
+            },
+            {
+                "title": "Rezervatsiya",
+                "text": "Agar mijoz hisobida etarli mablag' bo'lsa, rezervatsiya keyingi oyning 1-kunidan boshlab 2 oygacha taqdim etiladi.",
+                "button": "Faollashtirish"
+            },
+            {
+                "title": "Kredit to'lovi",
+                "text": "Xizmat oldindan to'lovsiz Internetga vaqtincha kirishni anglatadi, joriy oyning oxirigacha amal qiladi. Xizmat bepul taqdim etiladi va faqat jismoniy shaxslarga mavjud.",
+                "button": "Faollashtirish"
+            },
+            {
+                "title": "SMS xabarnoma",
+                "text": "Xizmat SMS xabarnomalarini o'z ichiga oladi. Batafsil",
+                "button": "Ulanish"
+            }
+        ],
+        "serviceCall": {
+            "title": "Texnik mutaxassis chaqirish:",
+            "description": "Chaqiruv narxi: 42 104 so'm",
+            "button": "Cha qirish"
+        }
+    },
+    "personalAccount": {
+        "title": "Shaxsiy kabinetga kirish",
+        "login": "Login",
+        "password": "Kalit",
+        "forgotPassword": "Parolingizni unutdingizmi?",
+        "loginButton": "Kirish",
+        "logoAlt": "Kompaniya logotipi",
+        "showPassword": "Kalitni ko'rsatish",
+        "hidePassword": "Kalitni yashirish",
+        "errors": {
+            "loginFormat": "Login example@gmail.com formatida bo'lishi kerak",
+            "passwordLength": "Kalit kamida 6 belgidan iborat bo'lishi kerak (harflar yoki raqamlar)"
+        }
+    },
+    "recovery": {
+        "title": "Parolni tiklash",
+        "registrationId": "Mijozning ro'yxatdan o'tish raqami (ID)",
+        "login": "Login",
+        "email": "Elektron pochta",
+        "back": "Ortga",
+        "submit": "Yuborish",
+        "logoAlt": "Kompaniya logotipi",
+        "submissionMessage": "Parolni tiklash so'rovi yuborildi. Elektron pochtangizni tekshiring."
+    },
+
+    "addServices": {
+        "title": "Qo'shimcha xizmat turlari",
+        "items": [
+            {
+                "title": "Platin raqam",
+                "text": "(78) 113 AA AA",
+                "button": "Ulanish",
+                "iconKey": "platina",
+                "alt": "Platin raqam belgisi"
+            },
+            {
+                "title": "Oltin raqam",
+                "text": "(78) 113 AA AA",
+                "textTwo": "(78) 113 AB AB",
+                "textThree": "(78) 113 AB BA",
+                "button": "Ulanish",
+                "iconKey": "golden",
+                "alt": "Oltin raqam belgisi"
+            },
+            {
+                "title": "Kumush raqam",
+                "text": "(78) 113 AB CD,",
+                "textTwo": "(78) 113 A0 B0",
+                "textThree": "(78) 113 A0 00,",
+                "textFour": "(78) 113 00 0A",
+                "button": "Ulanish",
+                "iconKey": "serebro",
+                "alt": "Kumush raqam belgisi"
+            },
+            {
+                "title": "Raqamni o'zgartirish",
+                "description": "Abonentning iltimosiga binoan telefon raqamini almashtirish",
+                "button": "Ulanish"
+            }
+        ]
+    },
+    "advantages": {
+        "title": "Asosiy afzalliklar",
+        "items": [
+            {
+                "title": "Ulanish o'rnatish vaqti",
+                "text": "ulanish o'rnatish vaqtini qisqartirish;"
+            },
+            {
+                "title": "Liniyalardan universal foydalanish",
+                "text": "Bir xil liniyalar orqali ham telefon suhbatlari, ham ma'lumot uzatishni amalga oshirish imkoniyati;"
+            },
+            {
+                "title": "Yuqori ovoz sifati",
+                "text": "qo'shimcha xizmatlarni taqdim etish;"
+            },
+            {
+                "title": "30 ta bir vaqtda ulanish",
+                "text": "Bitta abonent liniyasi orqali 30 ta ulanishni bir vaqtda o'rnatish mumkin."
+            }
+        ]
+    },
+    "phoneAnimation": {
+        "title": "Telefoniya",
+        "leftPhoneAlt": "Chap tomonda telefon",
+        "rightPhoneAlt": "O'ng tomonda telefon"
+    },
+    "isdnPlan": {
+        "common": {
+            "cta": "Taklif"
+        },
+        "first": {
+            "title": "First",
+            "subTitle": "ISDN telefoniya uchun tarif rejasi",
+            "services": [
+                {
+                    "title": "Kanal ajratish bilan jamoat tarmog'iga kirishni ta'minlash",
+                    "price": "970 000 so'm",
+                    "note": "Tariflar stansiyalararo aloqa liniyalarini kuchaytirish ishlarini moliyalashtirishni, shuningdek, vazirlik AKT egalarining kommutatsiya uskunalari va mahalliy telefon tarmog'i AKT o'rtasida ulanish liniyalari (raqamli kanallar) tashkil etish ishlari narxini o'z ichiga olmaydi."
+                },
+                {
+                    "title": "PRI ISDN raqamli kanali uchun oylik ijaraviy to'lov (to'liq yoki qisman)",
+                    "price": "97 000 so'm",
+                    "badge": "2 raqam bepul"
+                },
+                {
+                    "title": "Shahar ichidagi qo'ng'iroqlar",
+                    "price": "Bepul"
+                },
+                {
+                    "title": "Qo'shimcha raqamlarni ajratish uchun to'lov",
+                    "price": "210 518 so'm"
+                },
+                {
+                    "title": "Har bir qo'shimcha ajratilgan raqam uchun oylik abonent to'lovi",
+                    "price": "2105 so'm"
+                },
+                {
+                    "title": "O'zbekiston Respublikasi viloyatlariga chiqadigan 1 daqiqalik qo'ng'iroq narxi",
+                    "price": "99 so'm"
+                }
+            ]
+        }
+    },
+    "ngnPlan": {
+        "common": {
+            "offerLink": "Taklif",
+            "tariffHead": {
+                "name": "Xizmat turi",
+                "price": "Narx"
+            },
+            "buttonText": "Ulanish"
+        },
+        "legal": {
+            "title": "Yuridik shaxslar uchun",
+            "subTitle": "Korporativ mijozlar uchun",
+            "note": "** Ulanish narxiga qurilmani ta'min etish kiritilmagan.",
+            "tariffs": {
+                "0": {
+                    "name": "Ulanish**",
+                    "price": "97 000 so'm"
+                },
+                "1": {
+                    "name": "Abonent to'lovi",
+                    "price": "55 000 so'm"
+                },
+                "2": {
+                    "name": "Rezervatsiya",
+                    "price": "20 000 so'm"
+                },
+                "3": {
+                    "name": "Qayta ulanish",
+                    "price": "97 000 so'm"
+                },
+                "4": {
+                    "name": "Uskunani o'rnatish va sozlash uchun mutaxassis chaqirish",
+                    "price": "50 000 so'm"
+                }
+            }
+        },
+        "individual": {
+            "title": "Jismoniy shaxslar uchun",
+            "subTitle": "Uyda foydalanish uchun",
+            "note": "** Ulanish narxiga qurilmani ta'min etish kiritilmagan.",
+            "tariffs": {
+                "0": {
+                    "name": "Ulanish**",
+                    "period": "Bir martalik",
+                    "price": "97 000 so'm"
+                },
+                "1": {
+                    "name": "Abonent to'lovi",
+                    "period": "Oylik",
+                    "price": "30 000 so'm"
+                },
+                "2": {
+                    "name": "Rezervatsiya",
+                    "period": "Oylik, 6 oygacha",
+                    "price": "10 000 so'm"
+                },
+                "3": {
+                    "name": "Qayta ulanish",
+                    "period": "Bir martalik",
+                    "price": "97 000 so'm"
+                },
+                "4": {
+                    "name": "Uskunani o'rnatish va sozlash uchun mutaxassis chaqirish",
+                    "period": "Bir martalik",
+                    "price": "50 000 so'm"
+                }
+            }
+        }
+    },
+
+    "tariffPhone": {
+        "title": "Xizmat tariflari",
+        "isdnDefaultTitle": "PRI ISDN",
+        "ngnDefaultTitle": "NGN",
+        "defaultButton": "Ulanish",
+        "selectType": "Telefoniya turini tanlang",
+        "tariffHead": {
+            "name": "Xizmat turlari",
+            "price": "Narx"
+        }
+    },
+    "phone": {
+        "isdnTitle": {
+            "line1": "ISDN telefoniya",
+            "line2": "Raqamli telefoniya"
+        },
+        "ngnTitle": {
+            "line1": "NGN telefoniya",
+            "line2": "Ko'p xizmatli aloqa tarmoqlari"
+        },
+        "description": "\"Sharq Telekom\" kompaniyasi o'z mijozlariga to'liq telekommunikatsiya xizmatlari majmuasini taqdim etadi, birinchi navbatda — cheksiz miqdordagi abonent raqamlarini olish va ulardan foydalanish imkoniyati (shu jumladan AKT-113 dan), ajratilgan liniyalar hamda mavjud abonent telefon aloqalari yoki boshqa ma'lumot uzatish kanallaridan foydalangan holda."
+    },
+    "footer": {
+        "personalAccount": "Shaxsiy kabinet",
+        "coverageArea": "Qamrov zonasi",
+        "legalEntities": "Yuridik shaxslar uchun",
+        "salesDepartment": "Sotish bo'limi",
+        "technicalSupport": "Texnik qo'llab-quvvatlash",
+        "fax": "Faks",
+        "copyright": "©Sharkq Telecom {{year}}. Barcha huquqlar himoyalangan. Xizmatlar litsenziyasi tomonidan berilgan ",
+        "ginsic": "GINSIC",
+        "aboutCompany": "Kompaniya haqida",
+        "telephony": "Telefoniya",
+        "internet": "Internet",
+        "vacancies": "Vakansiya",
+        "faq": "F.A.Q",
+        "contacts": "Kontaktlar"
+    }
+}
